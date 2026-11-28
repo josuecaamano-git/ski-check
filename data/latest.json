@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T10:13:39.470Z",
+ "generatedAt": "2026-11-28T18:51:11.527Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,10 +13,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-11-27T16:00:00Z",
-    "validFrom": "2026-11-27T16:00:00Z",
-    "validTo": "2026-11-28T16:00:00Z",
-    "nextUpdate": "2026-11-28T16:00:00Z",
+    "publicationTime": "2026-11-28T16:00:00Z",
+    "validFrom": "2026-11-28T16:00:00Z",
+    "validTo": "2026-11-29T16:00:00Z",
+    "nextUpdate": "2026-11-29T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -44,7 +44,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "In isolated cases avalanches can be released in near-surface layers and reach medium size. \n The wind slabs of the last few days are in isolated cases prone to triggering. They are to be evaluated with care and prudence in very steep terrain. \n Careful route selection is recommended."
+      "comment": "The wind slabs of the last few days are in isolated cases prone to triggering. They are to be evaluated with care and prudence in very steep terrain. Avalanches can reach medium size. \n Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
      },
      {
       "type": "gliding_snow",
@@ -62,7 +62,7 @@
       "comment": "On grassy slopes more small and, in isolated cases, medium-sized gliding avalanches are possible. Caution is to be exercised in areas with glide cracks."
      }
     ],
-    "snowpack": "The snow depths are far above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still some coarse-grained old snow at the snow base. This is now covered by such a thick layer that barely any fractures can still be triggered in layers near the ground in the snowpack.",
+    "snowpack": "The snow depths are well above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still coarse-grained old snow in places at the snow base. This has now been covered by so much overlying snow that fractures in layers near the ground in the snowpack can barely be triggered any more.",
     "travelAdvisory": "",
     "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
@@ -71,16 +71,16 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-11-28T10:00:00Z",
+    "measuredAt": "2026-11-28T18:30:00Z",
     "historyHours": 24,
-    "snowDepth": 59.8,
+    "snowDepth": 60.5,
     "newSnow24": 8.1,
-    "depthChange24": -3.5,
+    "depthChange24": -1.5,
     "depthChange72": null,
-    "airTemp": -1.1,
+    "airTemp": -2.6,
     "windMean": 0.2,
-    "windGust": 5.8,
-    "windDir": 195,
+    "windGust": 1.2,
+    "windDir": 219.7,
     "windGustMax24": 5.8
    },
    "stationCandidates": [
@@ -98,10 +98,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-11-27T16:00:00Z",
-    "validFrom": "2026-11-27T16:00:00Z",
-    "validTo": "2026-11-28T16:00:00Z",
-    "nextUpdate": "2026-11-28T16:00:00Z",
+    "publicationTime": "2026-11-28T16:00:00Z",
+    "validFrom": "2026-11-28T16:00:00Z",
+    "validTo": "2026-11-29T16:00:00Z",
+    "nextUpdate": "2026-11-29T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -121,15 +121,13 @@
        "N",
        "NE",
        "E",
-       "SE",
-       "SW",
        "W",
        "NW"
       ],
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and somewhat older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches in some places. Mostly avalanches are medium-sized. \n Careful route selection is recommended."
+      "comment": "The wind slabs of the last few days are in some cases still prone to triggering. Winter sport participants can release avalanches in some places, including medium-sized ones. \n Careful route selection is recommended."
      },
      {
       "type": "gliding_snow",
@@ -147,25 +145,25 @@
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
      }
     ],
-    "snowpack": "The snow depths are far above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still some coarse-grained old snow at the snow base. This is now covered by such a thick layer that barely any fractures can still be triggered in layers near the ground in the snowpack.",
+    "snowpack": "The snow depths are well above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still coarse-grained old snow in places at the snow base. This has now been covered by so much overlying snow that fractures in layers near the ground in the snowpack can barely be triggered any more.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-11-28T10:00:00Z",
+    "measuredAt": "2026-11-28T18:30:00Z",
     "historyHours": 24,
-    "snowDepth": 59.8,
+    "snowDepth": 60.5,
     "newSnow24": 8.1,
-    "depthChange24": -3.5,
+    "depthChange24": -1.5,
     "depthChange72": null,
-    "airTemp": -1.1,
+    "airTemp": -2.6,
     "windMean": 0.2,
-    "windGust": 5.8,
-    "windDir": 195,
+    "windGust": 1.2,
+    "windDir": 219.7,
     "windGustMax24": 5.8
    },
    "stationCandidates": [
@@ -183,10 +181,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-11-27T16:00:00Z",
-    "validFrom": "2026-11-27T16:00:00Z",
-    "validTo": "2026-11-28T16:00:00Z",
-    "nextUpdate": "2026-11-28T16:00:00Z",
+    "publicationTime": "2026-11-28T16:00:00Z",
+    "validFrom": "2026-11-28T16:00:00Z",
+    "validTo": "2026-11-29T16:00:00Z",
+    "nextUpdate": "2026-11-29T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -206,15 +204,13 @@
        "N",
        "NE",
        "E",
-       "SE",
-       "SW",
        "W",
        "NW"
       ],
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and somewhat older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches in some places. Mostly avalanches are medium-sized. \n Careful route selection is recommended."
+      "comment": "The wind slabs of the last few days are in some cases still prone to triggering. Winter sport participants can release avalanches in some places, including medium-sized ones. \n Careful route selection is recommended."
      },
      {
       "type": "gliding_snow",
@@ -232,25 +228,25 @@
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
      }
     ],
-    "snowpack": "The snow depths are far above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still some coarse-grained old snow at the snow base. This is now covered by such a thick layer that barely any fractures can still be triggered in layers near the ground in the snowpack.",
+    "snowpack": "The snow depths are well above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still coarse-grained old snow in places at the snow base. This has now been covered by so much overlying snow that fractures in layers near the ground in the snowpack can barely be triggered any more.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
    "station": {
     "code": "CHA2",
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-11-28T10:00:00Z",
+    "measuredAt": "2026-11-28T18:30:00Z",
     "historyHours": 24,
-    "snowDepth": 95.3,
+    "snowDepth": 94.5,
     "newSnow24": 8,
-    "depthChange24": -4,
+    "depthChange24": -4.4,
     "depthChange72": null,
-    "airTemp": 1.3,
-    "windMean": 2.6,
-    "windGust": 3.5,
-    "windDir": 9.3,
+    "airTemp": 3,
+    "windMean": 2.9,
+    "windGust": 3.8,
+    "windDir": 275.5,
     "windGustMax24": 6.1
    },
    "stationCandidates": [
@@ -268,10 +264,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-11-27T16:00:00Z",
-    "validFrom": "2026-11-27T16:00:00Z",
-    "validTo": "2026-11-28T16:00:00Z",
-    "nextUpdate": "2026-11-28T16:00:00Z",
+    "publicationTime": "2026-11-28T16:00:00Z",
+    "validFrom": "2026-11-28T16:00:00Z",
+    "validTo": "2026-11-29T16:00:00Z",
+    "nextUpdate": "2026-11-29T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -291,15 +287,13 @@
        "N",
        "NE",
        "E",
-       "SE",
-       "SW",
        "W",
        "NW"
       ],
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and somewhat older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches in some places. Mostly avalanches are medium-sized. \n Careful route selection is recommended."
+      "comment": "The wind slabs of the last few days are in some cases still prone to triggering. Winter sport participants can release avalanches in some places, including medium-sized ones. \n Careful route selection is recommended."
      },
      {
       "type": "gliding_snow",
@@ -317,25 +311,25 @@
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
      }
     ],
-    "snowpack": "The snow depths are far above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still some coarse-grained old snow at the snow base. This is now covered by such a thick layer that barely any fractures can still be triggered in layers near the ground in the snowpack.",
+    "snowpack": "The snow depths are well above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still coarse-grained old snow in places at the snow base. This has now been covered by so much overlying snow that fractures in layers near the ground in the snowpack can barely be triggered any more.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
    "station": {
     "code": "DIA2",
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-11-28T10:00:00Z",
+    "measuredAt": "2026-11-28T18:30:00Z",
     "historyHours": 24,
-    "snowDepth": 129,
+    "snowDepth": 127.5,
     "newSnow24": 8.5,
-    "depthChange24": -4.1,
+    "depthChange24": -3.3,
     "depthChange72": null,
-    "airTemp": -1.4,
-    "windMean": 1.6,
-    "windGust": 3.4,
-    "windDir": 298.9,
+    "airTemp": -0.8,
+    "windMean": 3.2,
+    "windGust": 4.7,
+    "windDir": 304.9,
     "windGustMax24": 7.8
    },
    "stationCandidates": [
@@ -353,10 +347,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-11-27T16:00:00Z",
-    "validFrom": "2026-11-27T16:00:00Z",
-    "validTo": "2026-11-28T16:00:00Z",
-    "nextUpdate": "2026-11-28T16:00:00Z",
+    "publicationTime": "2026-11-28T16:00:00Z",
+    "validFrom": "2026-11-28T16:00:00Z",
+    "validTo": "2026-11-29T16:00:00Z",
+    "nextUpdate": "2026-11-29T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -384,7 +378,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "In isolated cases avalanches can be released in near-surface layers and reach medium size. \n The wind slabs of the last few days are in isolated cases prone to triggering. They are to be evaluated with care and prudence in very steep terrain. \n Careful route selection is recommended."
+      "comment": "The wind slabs of the last few days are in isolated cases prone to triggering. They are to be evaluated with care and prudence in very steep terrain. Avalanches can reach medium size. \n Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
      },
      {
       "type": "gliding_snow",
@@ -402,7 +396,7 @@
       "comment": "On grassy slopes more small and, in isolated cases, medium-sized gliding avalanches are possible. Caution is to be exercised in areas with glide cracks."
      }
     ],
-    "snowpack": "The snow depths are far above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still some coarse-grained old snow at the snow base. This is now covered by such a thick layer that barely any fractures can still be triggered in layers near the ground in the snowpack.",
+    "snowpack": "The snow depths are well above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still coarse-grained old snow in places at the snow base. This has now been covered by so much overlying snow that fractures in layers near the ground in the snowpack can barely be triggered any more.",
     "travelAdvisory": "",
     "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
@@ -411,16 +405,16 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-11-28T10:00:00Z",
+    "measuredAt": "2026-11-28T18:30:00Z",
     "historyHours": 24,
-    "snowDepth": 95.3,
+    "snowDepth": 94.5,
     "newSnow24": 8,
-    "depthChange24": -4,
+    "depthChange24": -4.4,
     "depthChange72": null,
-    "airTemp": 1.3,
-    "windMean": 2.6,
-    "windGust": 3.5,
-    "windDir": 9.3,
+    "airTemp": 3,
+    "windMean": 2.9,
+    "windGust": 3.8,
+    "windDir": 275.5,
     "windGustMax24": 6.1
    },
    "stationCandidates": [
@@ -438,10 +432,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-11-27T16:00:00Z",
-    "validFrom": "2026-11-27T16:00:00Z",
-    "validTo": "2026-11-28T16:00:00Z",
-    "nextUpdate": "2026-11-28T16:00:00Z",
+    "publicationTime": "2026-11-28T16:00:00Z",
+    "validFrom": "2026-11-28T16:00:00Z",
+    "validTo": "2026-11-29T16:00:00Z",
+    "nextUpdate": "2026-11-29T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -461,15 +455,13 @@
        "N",
        "NE",
        "E",
-       "SE",
-       "SW",
        "W",
        "NW"
       ],
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and somewhat older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches in some places. Mostly avalanches are medium-sized. \n Careful route selection is recommended."
+      "comment": "The wind slabs of the last few days are in some cases still prone to triggering. Winter sport participants can release avalanches in some places, including medium-sized ones. \n Careful route selection is recommended."
      },
      {
       "type": "gliding_snow",
@@ -487,26 +479,26 @@
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
      }
     ],
-    "snowpack": "The snow depths are far above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still some coarse-grained old snow at the snow base. This is now covered by such a thick layer that barely any fractures can still be triggered in layers near the ground in the snowpack.",
+    "snowpack": "The snow depths are well above average for the time of year, especially at elevated altitudes. Weak layers prone to triggering are most likely still present in near-surface layers.\nAbove approximately 2600 m, on shady slopes, there is still coarse-grained old snow in places at the snow base. This has now been covered by so much overlying snow that fractures in layers near the ground in the snowpack can barely be triggered any more.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
    "station": {
     "code": "ILI2",
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-11-28T10:00:00Z",
+    "measuredAt": "2026-11-28T18:30:00Z",
     "historyHours": 24,
-    "snowDepth": 68.8,
+    "snowDepth": 68.4,
     "newSnow24": 6.4,
-    "depthChange24": -2,
+    "depthChange24": -2.9,
     "depthChange72": null,
-    "airTemp": 1.9,
-    "windMean": 0.6,
-    "windGust": 2,
-    "windDir": 297.8,
-    "windGustMax24": 7
+    "airTemp": 2.8,
+    "windMean": 0.8,
+    "windGust": 2.1,
+    "windDir": 196.7,
+    "windGustMax24": 5.2
    },
    "stationCandidates": [
     "ILI2",
