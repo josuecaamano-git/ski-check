@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T07:48:44.832Z",
+ "generatedAt": "2026-12-04T16:53:51.483Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,10 +13,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-03T16:00:00Z",
-    "validFrom": "2026-12-03T16:00:00Z",
-    "validTo": "2026-12-04T16:00:00Z",
-    "nextUpdate": "2026-12-04T16:00:00Z",
+    "publicationTime": "2026-12-04T16:00:00Z",
+    "validFrom": "2026-12-04T16:00:00Z",
+    "validTo": "2026-12-05T16:00:00Z",
+    "nextUpdate": "2026-12-05T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -42,44 +42,29 @@
       "lower": 1400,
       "upper": null,
       "period": "all_day",
-      "comment": "Individual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 1,
-      "aspects": [
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "On steep grassy slopes individual gliding avalanches are possible. These can in some cases reach medium size."
+      "comment": "Individual avalanche prone locations are to be found in particular in extremely steep terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are above average for early December. The snow layering is mostly favourable. There are scarcely any weak layers present.",
+    "snowpack": "At elevated altitudes, snow depths are average. The snow layering is mostly favourable. Scarcely any weak layers are present. \nOn steep grassy slopes, gliding avalanches are possible in isolated cases.",
     "travelAdvisory": "",
-    "tendency": "Individual avalanche prone locations are to be found in particular in extremely steep terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Restraint should be exercised because avalanches can sweep people along and give rise to falls."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-04T07:30:00Z",
+    "measuredAt": "2026-12-04T16:30:00Z",
     "historyHours": 24,
-    "snowDepth": 52.7,
+    "snowDepth": 52.6,
     "newSnow24": 0,
-    "depthChange24": -0.3,
+    "depthChange24": -0.7,
     "depthChange72": null,
-    "airTemp": 1.9,
-    "windMean": 0.3,
-    "windGust": 1.5,
-    "windDir": 180.3,
-    "windGustMax24": 1.5
+    "airTemp": 1.6,
+    "windMean": 0.1,
+    "windGust": 0.5,
+    "windDir": 178.9,
+    "windGustMax24": 4.1
    },
    "stationCandidates": [
     "CHA3",
@@ -96,36 +81,22 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-03T16:00:00Z",
-    "validFrom": "2026-12-03T16:00:00Z",
-    "validTo": "2026-12-04T16:00:00Z",
-    "nextUpdate": "2026-12-04T16:00:00Z",
+    "publicationTime": "2026-12-04T16:00:00Z",
+    "validFrom": "2026-12-04T16:00:00Z",
+    "validTo": "2026-12-05T16:00:00Z",
+    "nextUpdate": "2026-12-05T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "minus",
+      "subdivision": null,
       "lower": null,
       "upper": null,
       "period": "all_day"
      }
     ],
     "problems": [
-     {
-      "type": "no_distinct_avalanche_problem",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "NW"
-      ],
-      "lower": 2400,
-      "upper": null,
-      "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. \n Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
-     },
      {
       "type": "gliding_snow",
       "level": 2,
@@ -140,9 +111,27 @@
       "upper": 2400,
       "period": "all_day",
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
+     },
+     {
+      "type": "no_distinct_avalanche_problem",
+      "level": 1,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. In high Alpine regions the prevalence of the avalanche prone locations will increase. \n Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
      }
     ],
-    "snowpack": "Snow depths are significantly above average for early December, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are so deeply buried that they can scarcely be triggered any more.",
+    "snowpack": "The snow depths are well above average, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are overlain so deeply that they can scarcely be triggered any more.\nWith the radiation-dominated weather, the snow surface is becoming increasingly faceted. Consequently, the propensity for avalanches to be triggered is continuing to decrease.",
     "travelAdvisory": "",
     "tendency": "Wet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible.\nDry avalanches\nIndividual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Restraint should be exercised because avalanches can sweep people along and give rise to falls."
    },
@@ -151,17 +140,17 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-04T07:30:00Z",
+    "measuredAt": "2026-12-04T16:30:00Z",
     "historyHours": 24,
-    "snowDepth": 52.7,
+    "snowDepth": 52.6,
     "newSnow24": 0,
-    "depthChange24": -0.3,
+    "depthChange24": -0.7,
     "depthChange72": null,
-    "airTemp": 1.9,
-    "windMean": 0.3,
-    "windGust": 1.5,
-    "windDir": 180.3,
-    "windGustMax24": 1.5
+    "airTemp": 1.6,
+    "windMean": 0.1,
+    "windGust": 0.5,
+    "windDir": 178.9,
+    "windGustMax24": 4.1
    },
    "stationCandidates": [
     "CHA3",
@@ -178,36 +167,22 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-03T16:00:00Z",
-    "validFrom": "2026-12-03T16:00:00Z",
-    "validTo": "2026-12-04T16:00:00Z",
-    "nextUpdate": "2026-12-04T16:00:00Z",
+    "publicationTime": "2026-12-04T16:00:00Z",
+    "validFrom": "2026-12-04T16:00:00Z",
+    "validTo": "2026-12-05T16:00:00Z",
+    "nextUpdate": "2026-12-05T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "minus",
+      "subdivision": null,
       "lower": null,
       "upper": null,
       "period": "all_day"
      }
     ],
     "problems": [
-     {
-      "type": "no_distinct_avalanche_problem",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "NW"
-      ],
-      "lower": 2400,
-      "upper": null,
-      "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. \n Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
-     },
      {
       "type": "gliding_snow",
       "level": 2,
@@ -222,9 +197,27 @@
       "upper": 2400,
       "period": "all_day",
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
+     },
+     {
+      "type": "no_distinct_avalanche_problem",
+      "level": 1,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. In high Alpine regions the prevalence of the avalanche prone locations will increase. \n Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
      }
     ],
-    "snowpack": "Snow depths are significantly above average for early December, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are so deeply buried that they can scarcely be triggered any more.",
+    "snowpack": "The snow depths are well above average, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are overlain so deeply that they can scarcely be triggered any more.\nWith the radiation-dominated weather, the snow surface is becoming increasingly faceted. Consequently, the propensity for avalanches to be triggered is continuing to decrease.",
     "travelAdvisory": "",
     "tendency": "Wet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible.\nDry avalanches\nIndividual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Restraint should be exercised because avalanches can sweep people along and give rise to falls."
    },
@@ -233,17 +226,17 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-04T07:30:00Z",
+    "measuredAt": "2026-12-04T16:30:00Z",
     "historyHours": 24,
-    "snowDepth": 84.1,
+    "snowDepth": 83.4,
     "newSnow24": 0,
-    "depthChange24": -1.1,
+    "depthChange24": -1.6,
     "depthChange72": null,
-    "airTemp": 3.3,
-    "windMean": 1.1,
-    "windGust": 1.6,
-    "windDir": 263.1,
-    "windGustMax24": 3.5
+    "airTemp": 0.8,
+    "windMean": 0.9,
+    "windGust": 2.4,
+    "windDir": 299.6,
+    "windGustMax24": 6
    },
    "stationCandidates": [
     "CHA2",
@@ -260,36 +253,22 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-03T16:00:00Z",
-    "validFrom": "2026-12-03T16:00:00Z",
-    "validTo": "2026-12-04T16:00:00Z",
-    "nextUpdate": "2026-12-04T16:00:00Z",
+    "publicationTime": "2026-12-04T16:00:00Z",
+    "validFrom": "2026-12-04T16:00:00Z",
+    "validTo": "2026-12-05T16:00:00Z",
+    "nextUpdate": "2026-12-05T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "minus",
+      "subdivision": null,
       "lower": null,
       "upper": null,
       "period": "all_day"
      }
     ],
     "problems": [
-     {
-      "type": "no_distinct_avalanche_problem",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "NW"
-      ],
-      "lower": 2400,
-      "upper": null,
-      "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. \n Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
-     },
      {
       "type": "gliding_snow",
       "level": 2,
@@ -304,9 +283,27 @@
       "upper": 2400,
       "period": "all_day",
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
+     },
+     {
+      "type": "no_distinct_avalanche_problem",
+      "level": 1,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. In high Alpine regions the prevalence of the avalanche prone locations will increase. \n Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
      }
     ],
-    "snowpack": "Snow depths are significantly above average for early December, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are so deeply buried that they can scarcely be triggered any more.",
+    "snowpack": "The snow depths are well above average, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are overlain so deeply that they can scarcely be triggered any more.\nWith the radiation-dominated weather, the snow surface is becoming increasingly faceted. Consequently, the propensity for avalanches to be triggered is continuing to decrease.",
     "travelAdvisory": "",
     "tendency": "Wet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible.\nDry avalanches\nIndividual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Restraint should be exercised because avalanches can sweep people along and give rise to falls."
    },
@@ -315,16 +312,16 @@
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-04T07:30:00Z",
+    "measuredAt": "2026-12-04T16:30:00Z",
     "historyHours": 24,
-    "snowDepth": 116.7,
+    "snowDepth": 116.4,
     "newSnow24": 0,
-    "depthChange24": -2,
+    "depthChange24": -1.9,
     "depthChange72": null,
-    "airTemp": 0.4,
-    "windMean": 1.1,
-    "windGust": 1.9,
-    "windDir": 252,
+    "airTemp": -4,
+    "windMean": 2,
+    "windGust": 3,
+    "windDir": 282.1,
     "windGustMax24": 4.4
    },
    "stationCandidates": [
@@ -342,10 +339,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-03T16:00:00Z",
-    "validFrom": "2026-12-03T16:00:00Z",
-    "validTo": "2026-12-04T16:00:00Z",
-    "nextUpdate": "2026-12-04T16:00:00Z",
+    "publicationTime": "2026-12-04T16:00:00Z",
+    "validFrom": "2026-12-04T16:00:00Z",
+    "validTo": "2026-12-05T16:00:00Z",
+    "nextUpdate": "2026-12-05T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -371,44 +368,29 @@
       "lower": 1400,
       "upper": null,
       "period": "all_day",
-      "comment": "Individual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 1,
-      "aspects": [
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "On steep grassy slopes individual gliding avalanches are possible. These can in some cases reach medium size."
+      "comment": "Individual avalanche prone locations are to be found in particular in extremely steep terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are above average for early December. The snow layering is mostly favourable. There are scarcely any weak layers present.",
+    "snowpack": "At elevated altitudes, snow depths are average. The snow layering is mostly favourable. Scarcely any weak layers are present. \nOn steep grassy slopes, gliding avalanches are possible in isolated cases.",
     "travelAdvisory": "",
-    "tendency": "Individual avalanche prone locations are to be found in particular in extremely steep terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Restraint should be exercised because avalanches can sweep people along and give rise to falls."
    },
    "station": {
     "code": "CHA2",
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-12-04T07:30:00Z",
+    "measuredAt": "2026-12-04T16:30:00Z",
     "historyHours": 24,
-    "snowDepth": 84.1,
+    "snowDepth": 83.4,
     "newSnow24": 0,
-    "depthChange24": -1.1,
+    "depthChange24": -1.6,
     "depthChange72": null,
-    "airTemp": 3.3,
-    "windMean": 1.1,
-    "windGust": 1.6,
-    "windDir": 263.1,
-    "windGustMax24": 3.5
+    "airTemp": 0.8,
+    "windMean": 0.9,
+    "windGust": 2.4,
+    "windDir": 299.6,
+    "windGustMax24": 6
    },
    "stationCandidates": [
     "CHA2",
@@ -425,36 +407,22 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-03T16:00:00Z",
-    "validFrom": "2026-12-03T16:00:00Z",
-    "validTo": "2026-12-04T16:00:00Z",
-    "nextUpdate": "2026-12-04T16:00:00Z",
+    "publicationTime": "2026-12-04T16:00:00Z",
+    "validFrom": "2026-12-04T16:00:00Z",
+    "validTo": "2026-12-05T16:00:00Z",
+    "nextUpdate": "2026-12-05T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "minus",
+      "subdivision": null,
       "lower": null,
       "upper": null,
       "period": "all_day"
      }
     ],
     "problems": [
-     {
-      "type": "no_distinct_avalanche_problem",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "NW"
-      ],
-      "lower": 2400,
-      "upper": null,
-      "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. \n Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
-     },
      {
       "type": "gliding_snow",
       "level": 2,
@@ -469,9 +437,27 @@
       "upper": 2400,
       "period": "all_day",
       "comment": "On steep grassy slopes more gliding avalanches are possible, in particular medium-sized ones. Caution is to be exercised in areas with glide cracks."
+     },
+     {
+      "type": "no_distinct_avalanche_problem",
+      "level": 1,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. In high Alpine regions the prevalence of the avalanche prone locations will increase. \n Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
      }
     ],
-    "snowpack": "Snow depths are significantly above average for early December, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are so deeply buried that they can scarcely be triggered any more.",
+    "snowpack": "The snow depths are well above average, especially at elevated altitudes. The snow layering is mostly favourable. Faceted weak layers at the snow base are overlain so deeply that they can scarcely be triggered any more.\nWith the radiation-dominated weather, the snow surface is becoming increasingly faceted. Consequently, the propensity for avalanches to be triggered is continuing to decrease.",
     "travelAdvisory": "",
     "tendency": "Wet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible.\nDry avalanches\nIndividual avalanche prone locations for dry avalanches are to be found in particular in extremely steep terrain. Restraint should be exercised because avalanches can sweep people along and give rise to falls."
    },
@@ -480,17 +466,17 @@
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-04T07:30:00Z",
+    "measuredAt": "2026-12-04T16:30:00Z",
     "historyHours": 24,
-    "snowDepth": 61.5,
+    "snowDepth": 60.8,
     "newSnow24": 0,
-    "depthChange24": -0.3,
+    "depthChange24": -0.8,
     "depthChange72": null,
-    "airTemp": 3.6,
-    "windMean": 0.4,
-    "windGust": 1.3,
-    "windDir": 264.5,
-    "windGustMax24": 3.3
+    "airTemp": 2.4,
+    "windMean": 0.5,
+    "windGust": 2,
+    "windDir": 209.6,
+    "windGustMax24": 6
    },
    "stationCandidates": [
     "ILI2",
