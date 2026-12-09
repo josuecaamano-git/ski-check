@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:35:27.817Z",
+ "generatedAt": "2026-12-09T20:38:49.005Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,16 +13,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-08T16:00:00Z",
-    "validFrom": "2026-12-08T16:00:00Z",
-    "validTo": "2026-12-09T16:00:00Z",
-    "nextUpdate": "2026-12-09T16:00:00Z",
+    "publicationTime": "2026-12-09T16:00:00Z",
+    "validFrom": "2026-12-09T16:00:00Z",
+    "validTo": "2026-12-10T16:00:00Z",
+    "nextUpdate": "2026-12-10T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
-      "level": 1,
-      "value": "low",
-      "subdivision": null,
+      "level": 3,
+      "value": "considerable",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -30,42 +30,62 @@
     ],
     "problems": [
      {
-      "type": "no_distinct_avalanche_problem",
-      "level": 1,
+      "type": "new_snow",
+      "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 1600,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "Individual avalanche prone locations are to be found in extremely steep terrain. As a consequence of a strengthening wind, small wind slabs will form in the afternoon at elevated altitudes. These are to be avoided in extreme terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+     },
+     {
+      "type": "persistent_weak_layers",
+      "level": 3,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are average. The snow layering is mostly favourable. Scarcely any weak layers are present.\nWith the clear-sky weather, the snow surface on shady slopes became faceted and loose. In addition, surface hoar is present in some places. The old snow surface is a rather weak substrate for the snowfall of the coming days.\nOn steep grassy slopes, gliding avalanches are possible in isolated cases.",
+    "snowpack": "During the fair weather period that has just ended, the snow surface became faceted and loose, especially on shady slopes. This also applies below the tree line. In addition, surface hoar is present in places. New and wind-drifted snow will thus be deposited on a weak old snow surface.\nFractures in deep layers of the old snow are scarcely to be expected.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase significantly. Single winter sport participants can release avalanches. Backcountry touring calls for experience in the assessment of avalanche danger."
+    "tendency": "The danger exists in particular in alpine snow sports terrain. \n The large quantity of fresh snow and the wind slabs that are being formed by the strong to storm force northwesterly wind will be deposited on the unfavourable surface of an old snowpack. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Many medium-sized and, in many cases, large natural avalanches are to be expected. Remotely triggered avalanches are possible. \n The conditions are dangerous for backcountry touring and other off-piste activities. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack serve as an alarm indicating the danger."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-09T05:30:00Z",
+    "measuredAt": "2026-12-09T20:30:00Z",
     "historyHours": 24,
-    "snowDepth": 47.6,
+    "snowDepth": 52.7,
     "newSnow24": 0,
-    "depthChange24": -1,
+    "depthChange24": 4.9,
     "depthChange72": null,
-    "airTemp": -3.8,
-    "windMean": 0.1,
-    "windGust": 1.1,
-    "windDir": 157.3,
-    "windGustMax24": 2.3
+    "airTemp": -0.6,
+    "windMean": 1.9,
+    "windGust": 4.3,
+    "windDir": 196.1,
+    "windGustMax24": 4.3
    },
    "stationCandidates": [
     "CHA3",
@@ -82,16 +102,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-08T16:00:00Z",
-    "validFrom": "2026-12-08T16:00:00Z",
-    "validTo": "2026-12-09T16:00:00Z",
-    "nextUpdate": "2026-12-09T16:00:00Z",
+    "publicationTime": "2026-12-09T16:00:00Z",
+    "validFrom": "2026-12-09T16:00:00Z",
+    "validTo": "2026-12-10T16:00:00Z",
+    "nextUpdate": "2026-12-10T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
-      "level": 1,
-      "value": "low",
-      "subdivision": null,
+      "level": 3,
+      "value": "considerable",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -99,42 +119,62 @@
     ],
     "problems": [
      {
-      "type": "no_distinct_avalanche_problem",
-      "level": 1,
+      "type": "new_snow",
+      "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2200,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. As a consequence of a strengthening northwesterly wind, small wind slabs will form in the afternoon at elevated altitudes. These are to be avoided in extreme terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls. \n Individual gliding avalanches can also occur. These can reach large size. Caution is to be exercised in areas with glide cracks."
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+     },
+     {
+      "type": "persistent_weak_layers",
+      "level": 3,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are well above average for the time of year. The snow layering is mostly favourable. Faceted weak layers at the snow base are buried so deeply that they can scarcely be triggered any more.\nAs a result of the radiation-dominated weather, the snow surface on shady slopes became faceted and loose. In addition, surface hoar is present in some places. The old snow surface is a rather weak substrate for the snowfall in the coming days.",
+    "snowpack": "During the fair-weather period that has just ended, the snow surface became faceted and loose, especially on shady slopes. This also applies below the tree line. In addition, surface hoar is present in some places. New and wind-drifted snow will therefore be deposited onto a weak old snow surface.\nAt elevated altitudes, snow depths are well above average for the time of year. In the lower part of the old snowpack, weak layers consisting of faceted crystals are present, but these are overlain so deeply that they can scarcely be triggered anymore.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase significantly. Even single winter sport participants can release avalanches. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+    "tendency": "The danger exists in particular in alpine snow sports terrain. \n The large quantity of fresh snow and the wind slabs that are being formed by the strong to storm force northwesterly wind will be deposited on the unfavourable surface of an old snowpack. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Many medium-sized and, in many cases, large natural avalanches are to be expected. Remotely triggered avalanches are possible. \n The conditions are dangerous for backcountry touring and other off-piste activities. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack serve as an alarm indicating the danger."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-09T05:30:00Z",
+    "measuredAt": "2026-12-09T20:30:00Z",
     "historyHours": 24,
-    "snowDepth": 47.6,
+    "snowDepth": 52.7,
     "newSnow24": 0,
-    "depthChange24": -1,
+    "depthChange24": 4.9,
     "depthChange72": null,
-    "airTemp": -3.8,
-    "windMean": 0.1,
-    "windGust": 1.1,
-    "windDir": 157.3,
-    "windGustMax24": 2.3
+    "airTemp": -0.6,
+    "windMean": 1.9,
+    "windGust": 4.3,
+    "windDir": 196.1,
+    "windGustMax24": 4.3
    },
    "stationCandidates": [
     "CHA3",
@@ -151,16 +191,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-08T16:00:00Z",
-    "validFrom": "2026-12-08T16:00:00Z",
-    "validTo": "2026-12-09T16:00:00Z",
-    "nextUpdate": "2026-12-09T16:00:00Z",
+    "publicationTime": "2026-12-09T16:00:00Z",
+    "validFrom": "2026-12-09T16:00:00Z",
+    "validTo": "2026-12-10T16:00:00Z",
+    "nextUpdate": "2026-12-10T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
-      "level": 1,
-      "value": "low",
-      "subdivision": null,
+      "level": 3,
+      "value": "considerable",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -168,42 +208,62 @@
     ],
     "problems": [
      {
-      "type": "no_distinct_avalanche_problem",
-      "level": 1,
+      "type": "new_snow",
+      "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2200,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. As a consequence of a strengthening northwesterly wind, small wind slabs will form in the afternoon at elevated altitudes. These are to be avoided in extreme terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls. \n Individual gliding avalanches can also occur. These can reach large size. Caution is to be exercised in areas with glide cracks."
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+     },
+     {
+      "type": "persistent_weak_layers",
+      "level": 3,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are well above average for the time of year. The snow layering is mostly favourable. Faceted weak layers at the snow base are buried so deeply that they can scarcely be triggered any more.\nAs a result of the radiation-dominated weather, the snow surface on shady slopes became faceted and loose. In addition, surface hoar is present in some places. The old snow surface is a rather weak substrate for the snowfall in the coming days.",
+    "snowpack": "During the fair-weather period that has just ended, the snow surface became faceted and loose, especially on shady slopes. This also applies below the tree line. In addition, surface hoar is present in some places. New and wind-drifted snow will therefore be deposited onto a weak old snow surface.\nAt elevated altitudes, snow depths are well above average for the time of year. In the lower part of the old snowpack, weak layers consisting of faceted crystals are present, but these are overlain so deeply that they can scarcely be triggered anymore.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase significantly. Even single winter sport participants can release avalanches. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+    "tendency": "The danger exists in particular in alpine snow sports terrain. \n The large quantity of fresh snow and the wind slabs that are being formed by the strong to storm force northwesterly wind will be deposited on the unfavourable surface of an old snowpack. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Many medium-sized and, in many cases, large natural avalanches are to be expected. Remotely triggered avalanches are possible. \n The conditions are dangerous for backcountry touring and other off-piste activities. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack serve as an alarm indicating the danger."
    },
    "station": {
     "code": "CHA2",
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-09T05:30:00Z",
+    "measuredAt": "2026-12-09T20:30:00Z",
     "historyHours": 24,
-    "snowDepth": 77,
+    "snowDepth": 85.2,
     "newSnow24": 0,
-    "depthChange24": -0.3,
+    "depthChange24": 7.5,
     "depthChange72": null,
-    "airTemp": -1.1,
-    "windMean": 1.9,
-    "windGust": 2.6,
-    "windDir": 282.2,
-    "windGustMax24": 4.1
+    "airTemp": -3,
+    "windMean": 0.6,
+    "windGust": 2.3,
+    "windDir": 261.3,
+    "windGustMax24": 8.2
    },
    "stationCandidates": [
     "CHA2",
@@ -220,16 +280,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-08T16:00:00Z",
-    "validFrom": "2026-12-08T16:00:00Z",
-    "validTo": "2026-12-09T16:00:00Z",
-    "nextUpdate": "2026-12-09T16:00:00Z",
+    "publicationTime": "2026-12-09T16:00:00Z",
+    "validFrom": "2026-12-09T16:00:00Z",
+    "validTo": "2026-12-10T16:00:00Z",
+    "nextUpdate": "2026-12-10T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
-      "level": 1,
-      "value": "low",
-      "subdivision": null,
+      "level": 3,
+      "value": "considerable",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -237,42 +297,62 @@
     ],
     "problems": [
      {
-      "type": "no_distinct_avalanche_problem",
-      "level": 1,
+      "type": "new_snow",
+      "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2200,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. As a consequence of a strengthening northwesterly wind, small wind slabs will form in the afternoon at elevated altitudes. These are to be avoided in extreme terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls. \n Individual gliding avalanches can also occur. These can reach large size. Caution is to be exercised in areas with glide cracks."
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+     },
+     {
+      "type": "persistent_weak_layers",
+      "level": 3,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are well above average for the time of year. The snow layering is mostly favourable. Faceted weak layers at the snow base are buried so deeply that they can scarcely be triggered any more.\nAs a result of the radiation-dominated weather, the snow surface on shady slopes became faceted and loose. In addition, surface hoar is present in some places. The old snow surface is a rather weak substrate for the snowfall in the coming days.",
+    "snowpack": "During the fair-weather period that has just ended, the snow surface became faceted and loose, especially on shady slopes. This also applies below the tree line. In addition, surface hoar is present in some places. New and wind-drifted snow will therefore be deposited onto a weak old snow surface.\nAt elevated altitudes, snow depths are well above average for the time of year. In the lower part of the old snowpack, weak layers consisting of faceted crystals are present, but these are overlain so deeply that they can scarcely be triggered anymore.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase significantly. Even single winter sport participants can release avalanches. Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+    "tendency": "The danger exists in particular in alpine snow sports terrain. \n The large quantity of fresh snow and the wind slabs that are being formed by the strong to storm force northwesterly wind will be deposited on the unfavourable surface of an old snowpack. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Many medium-sized and, in many cases, large natural avalanches are to be expected. Remotely triggered avalanches are possible. \n The conditions are dangerous for backcountry touring and other off-piste activities. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack serve as an alarm indicating the danger."
    },
    "station": {
     "code": "DIA2",
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-09T05:30:00Z",
+    "measuredAt": "2026-12-09T20:30:00Z",
     "historyHours": 24,
-    "snowDepth": 110.9,
+    "snowDepth": 117.4,
     "newSnow24": 0,
-    "depthChange24": -1.1,
+    "depthChange24": 6.5,
     "depthChange72": null,
-    "airTemp": -7.5,
-    "windMean": 4,
-    "windGust": 5.8,
-    "windDir": 285.3,
-    "windGustMax24": 7.4
+    "airTemp": -3.9,
+    "windMean": 0.2,
+    "windGust": 3.9,
+    "windDir": 318.8,
+    "windGustMax24": 11.6
    },
    "stationCandidates": [
     "DIA2",
@@ -289,16 +369,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-08T16:00:00Z",
-    "validFrom": "2026-12-08T16:00:00Z",
-    "validTo": "2026-12-09T16:00:00Z",
-    "nextUpdate": "2026-12-09T16:00:00Z",
+    "publicationTime": "2026-12-09T16:00:00Z",
+    "validFrom": "2026-12-09T16:00:00Z",
+    "validTo": "2026-12-10T16:00:00Z",
+    "nextUpdate": "2026-12-10T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
-      "level": 1,
-      "value": "low",
-      "subdivision": null,
+      "level": 3,
+      "value": "considerable",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -306,42 +386,62 @@
     ],
     "problems": [
      {
-      "type": "no_distinct_avalanche_problem",
-      "level": 1,
+      "type": "new_snow",
+      "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 1600,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "Individual avalanche prone locations are to be found in extremely steep terrain. As a consequence of a strengthening wind, small wind slabs will form in the afternoon at elevated altitudes. These are to be avoided in extreme terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls."
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+     },
+     {
+      "type": "persistent_weak_layers",
+      "level": 3,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are average. The snow layering is mostly favourable. Scarcely any weak layers are present.\nWith the clear-sky weather, the snow surface on shady slopes became faceted and loose. In addition, surface hoar is present in some places. The old snow surface is a rather weak substrate for the snowfall of the coming days.\nOn steep grassy slopes, gliding avalanches are possible in isolated cases.",
+    "snowpack": "During the fair weather period that has just ended, the snow surface became faceted and loose, especially on shady slopes. This also applies below the tree line. In addition, surface hoar is present in places. New and wind-drifted snow will thus be deposited on a weak old snow surface.\nFractures in deep layers of the old snow are scarcely to be expected.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase significantly. Single winter sport participants can release avalanches. Backcountry touring calls for experience in the assessment of avalanche danger."
+    "tendency": "The danger exists in particular in alpine snow sports terrain. \n The large quantity of fresh snow and the wind slabs that are being formed by the strong to storm force northwesterly wind will be deposited on the unfavourable surface of an old snowpack. In isolated cases avalanches can also be triggered in near-ground layers. This applies in particular on very steep shady slopes above approximately 2600 m. Many medium-sized and, in many cases, large natural avalanches are to be expected. Remotely triggered avalanches are possible. \n The conditions are dangerous for backcountry touring and other off-piste activities. Whumpfing sounds and the formation of shooting cracks when stepping on the snowpack serve as an alarm indicating the danger."
    },
    "station": {
     "code": "CHA2",
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-12-09T05:30:00Z",
+    "measuredAt": "2026-12-09T20:30:00Z",
     "historyHours": 24,
-    "snowDepth": 77,
+    "snowDepth": 85.2,
     "newSnow24": 0,
-    "depthChange24": -0.3,
+    "depthChange24": 7.5,
     "depthChange72": null,
-    "airTemp": -1.1,
-    "windMean": 1.9,
-    "windGust": 2.6,
-    "windDir": 282.2,
-    "windGustMax24": 4.1
+    "airTemp": -3,
+    "windMean": 0.6,
+    "windGust": 2.3,
+    "windDir": 261.3,
+    "windGustMax24": 8.2
    },
    "stationCandidates": [
     "CHA2",
@@ -358,16 +458,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-08T16:00:00Z",
-    "validFrom": "2026-12-08T16:00:00Z",
-    "validTo": "2026-12-09T16:00:00Z",
-    "nextUpdate": "2026-12-09T16:00:00Z",
+    "publicationTime": "2026-12-09T16:00:00Z",
+    "validFrom": "2026-12-09T16:00:00Z",
+    "validTo": "2026-12-10T16:00:00Z",
+    "nextUpdate": "2026-12-10T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
-      "level": 1,
-      "value": "low",
-      "subdivision": null,
+      "level": 3,
+      "value": "considerable",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -375,42 +475,62 @@
     ],
     "problems": [
      {
-      "type": "no_distinct_avalanche_problem",
-      "level": 1,
+      "type": "new_snow",
+      "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2200,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "Dry avalanches can in very isolated cases be released in near-surface layers and reach medium size. As a consequence of a strengthening northwesterly wind, small wind slabs will form in the afternoon at elevated altitudes. These are to be avoided in extreme terrain. Apart from the danger of being buried, restraint should be exercised in particular in view of the danger of avalanches sweeping people along and giving rise to falls. \n Individual gliding avalanches can also occur. These can reach large size. Caution is to be exercised in areas with glide cracks."
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
+     },
+     {
+      "type": "persistent_weak_layers",
+      "level": 3,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "The fresh snow and in particular the wind slabs that are being formed by the sometimes strong westerly wind will be deposited on the unfavourable surface of an old snowpack. Single winter sport participants can release avalanches easily, including medium-sized ones. Whumpfing sounds can indicate the danger. \n Backcountry touring and other off-piste activities call for experience in the assessment of avalanche danger and caution."
      }
     ],
-    "snowpack": "At elevated altitudes, snow depths are well above average for the time of year. The snow layering is mostly favourable. Faceted weak layers at the snow base are buried so deeply that they can scarcely be triggered any more.\nAs a result of the radiation-dominated weather, the snow surface on shady slopes became faceted and loose. In addition, surface hoar is present in some places. The old snow surface is a rather weak substrate for the snowfall in the coming days.",
+    "snowpack": "During the fair-weather period that has just ended, the snow surface became faceted and loose, especially on shady slopes. This also applies below the tree line. In addition, surface hoar is present in some places. New and wind-drifted snow will therefore be deposited onto a weak old snow surface.\nAt elevated altitudes, snow depths are well above average for the time of year. In the lower part of the old snowpack, weak layers consisting of faceted crystals are present, but these are overlain so deeply that they can scarcely be triggered anymore.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase markedly. Persons can release avalanches. Careful route selection is required."
+    "tendency": "The avalanche danger will increase. Even single winter sport participants can release avalanches in many places. These can also be triggered in deep layers and reach dangerously large size. Natural avalanches are to be expected. The conditions are critical for backcountry touring and other off-piste activities."
    },
    "station": {
     "code": "ILI2",
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-09T05:00:00Z",
+    "measuredAt": "2026-12-09T20:00:00Z",
     "historyHours": 23,
-    "snowDepth": 57.3,
+    "snowDepth": 60.6,
     "newSnow24": 0,
-    "depthChange24": -0.4,
+    "depthChange24": 3.1,
     "depthChange72": null,
-    "airTemp": -0.4,
-    "windMean": 0.5,
-    "windGust": 1.7,
-    "windDir": 199.6,
-    "windGustMax24": 3.5
+    "airTemp": -1.5,
+    "windMean": 1.1,
+    "windGust": 5.6,
+    "windDir": 295.9,
+    "windGustMax24": 9.1
    },
    "stationCandidates": [
     "ILI2",
