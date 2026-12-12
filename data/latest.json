@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:44:16.330Z",
+ "generatedAt": "2026-12-12T10:58:48.576Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,10 +13,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-11T16:00:00Z",
-    "validFrom": "2026-12-11T16:00:00Z",
+    "publicationTime": "2026-12-12T07:00:00Z",
+    "validFrom": "2026-12-12T07:00:00Z",
     "validTo": "2026-12-12T16:00:00Z",
-    "nextUpdate": "2026-12-12T07:00:00Z",
+    "nextUpdate": "2026-12-12T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -55,17 +55,17 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-11T20:30:00Z",
+    "measuredAt": "2026-12-12T10:30:00Z",
     "historyHours": 24,
-    "snowDepth": 81.1,
-    "newSnow24": 8,
-    "depthChange24": 12.5,
+    "snowDepth": 75.3,
+    "newSnow24": 25,
+    "depthChange24": -3.2,
     "depthChange72": null,
-    "airTemp": -4.1,
-    "windMean": 1.3,
-    "windGust": 6.7,
-    "windDir": 151.9,
-    "windGustMax24": 7
+    "airTemp": -1.9,
+    "windMean": null,
+    "windGust": null,
+    "windDir": null,
+    "windGustMax24": null
    },
    "stationCandidates": [
     "CHA3",
@@ -82,10 +82,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-11T16:00:00Z",
-    "validFrom": "2026-12-11T16:00:00Z",
+    "publicationTime": "2026-12-12T07:00:00Z",
+    "validFrom": "2026-12-12T07:00:00Z",
     "validTo": "2026-12-12T16:00:00Z",
-    "nextUpdate": "2026-12-12T07:00:00Z",
+    "nextUpdate": "2026-12-12T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -124,17 +124,17 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-11T20:30:00Z",
+    "measuredAt": "2026-12-12T10:30:00Z",
     "historyHours": 24,
-    "snowDepth": 81.1,
-    "newSnow24": 8,
-    "depthChange24": 12.5,
+    "snowDepth": 75.3,
+    "newSnow24": 25,
+    "depthChange24": -3.2,
     "depthChange72": null,
-    "airTemp": -4.1,
-    "windMean": 1.3,
-    "windGust": 6.7,
-    "windDir": 151.9,
-    "windGustMax24": 7
+    "airTemp": -1.9,
+    "windMean": null,
+    "windGust": null,
+    "windDir": null,
+    "windGustMax24": null
    },
    "stationCandidates": [
     "CHA3",
@@ -151,10 +151,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-11T16:00:00Z",
-    "validFrom": "2026-12-11T16:00:00Z",
+    "publicationTime": "2026-12-12T07:00:00Z",
+    "validFrom": "2026-12-12T07:00:00Z",
     "validTo": "2026-12-12T16:00:00Z",
-    "nextUpdate": "2026-12-12T07:00:00Z",
+    "nextUpdate": "2026-12-12T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -193,17 +193,17 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-11T20:30:00Z",
+    "measuredAt": "2026-12-12T10:30:00Z",
     "historyHours": 24,
-    "snowDepth": 145,
-    "newSnow24": 13.8,
-    "depthChange24": 28.1,
+    "snowDepth": 139.7,
+    "newSnow24": 42.4,
+    "depthChange24": 11.7,
     "depthChange72": null,
-    "airTemp": -7.1,
-    "windMean": 1.2,
-    "windGust": 7.3,
-    "windDir": 202.3,
-    "windGustMax24": 10.6
+    "airTemp": -7.6,
+    "windMean": null,
+    "windGust": null,
+    "windDir": null,
+    "windGustMax24": null
    },
    "stationCandidates": [
     "CHA2",
@@ -220,10 +220,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-11T16:00:00Z",
-    "validFrom": "2026-12-11T16:00:00Z",
+    "publicationTime": "2026-12-12T07:00:00Z",
+    "validFrom": "2026-12-12T07:00:00Z",
     "validTo": "2026-12-12T16:00:00Z",
-    "nextUpdate": "2026-12-12T07:00:00Z",
+    "nextUpdate": "2026-12-12T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -262,17 +262,17 @@
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-11T20:30:00Z",
+    "measuredAt": "2026-12-12T10:30:00Z",
     "historyHours": 24,
-    "snowDepth": 157,
-    "newSnow24": 13,
-    "depthChange24": 21.5,
+    "snowDepth": 152,
+    "newSnow24": 24.7,
+    "depthChange24": 6.9,
     "depthChange72": null,
-    "airTemp": -9.3,
-    "windMean": 3.9,
-    "windGust": 12.8,
-    "windDir": 311.8,
-    "windGustMax24": 18.3
+    "airTemp": -7.9,
+    "windMean": 2.9,
+    "windGust": 4.8,
+    "windDir": 293.9,
+    "windGustMax24": 13.7
    },
    "stationCandidates": [
     "DIA2",
@@ -289,10 +289,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-11T16:00:00Z",
-    "validFrom": "2026-12-11T16:00:00Z",
+    "publicationTime": "2026-12-12T07:00:00Z",
+    "validFrom": "2026-12-12T07:00:00Z",
     "validTo": "2026-12-12T16:00:00Z",
-    "nextUpdate": "2026-12-12T07:00:00Z",
+    "nextUpdate": "2026-12-12T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -331,17 +331,17 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-12-11T20:30:00Z",
+    "measuredAt": "2026-12-12T10:30:00Z",
     "historyHours": 24,
-    "snowDepth": 145,
-    "newSnow24": 13.8,
-    "depthChange24": 28.1,
+    "snowDepth": 139.7,
+    "newSnow24": 42.4,
+    "depthChange24": 11.7,
     "depthChange72": null,
-    "airTemp": -7.1,
-    "windMean": 1.2,
-    "windGust": 7.3,
-    "windDir": 202.3,
-    "windGustMax24": 10.6
+    "airTemp": -7.6,
+    "windMean": null,
+    "windGust": null,
+    "windDir": null,
+    "windGustMax24": null
    },
    "stationCandidates": [
     "CHA2",
@@ -358,10 +358,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-11T16:00:00Z",
-    "validFrom": "2026-12-11T16:00:00Z",
+    "publicationTime": "2026-12-12T07:00:00Z",
+    "validFrom": "2026-12-12T07:00:00Z",
     "validTo": "2026-12-12T16:00:00Z",
-    "nextUpdate": "2026-12-12T07:00:00Z",
+    "nextUpdate": "2026-12-12T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -400,17 +400,17 @@
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-11T20:30:00Z",
+    "measuredAt": "2026-12-12T10:30:00Z",
     "historyHours": 24,
-    "snowDepth": 84.8,
-    "newSnow24": 4.7,
-    "depthChange24": 12.6,
+    "snowDepth": 83.3,
+    "newSnow24": 19.8,
+    "depthChange24": 1.5,
     "depthChange72": null,
-    "airTemp": -5.4,
-    "windMean": 3,
-    "windGust": 7.1,
-    "windDir": 354.1,
-    "windGustMax24": 12.9
+    "airTemp": -6.6,
+    "windMean": 1.2,
+    "windGust": 2,
+    "windDir": 343.1,
+    "windGustMax24": 11.5
    },
    "stationCandidates": [
     "ILI2",
