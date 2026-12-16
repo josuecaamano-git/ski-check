@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T12:16:23.588Z",
+ "generatedAt": "2026-12-16T21:39:34.277Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,16 +13,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-16T07:00:00Z",
-    "validFrom": "2026-12-16T07:00:00Z",
-    "validTo": "2026-12-16T16:00:00Z",
-    "nextUpdate": "2026-12-16T16:00:00Z",
+    "publicationTime": "2026-12-16T16:00:00Z",
+    "validFrom": "2026-12-16T16:00:00Z",
+    "validTo": "2026-12-17T16:00:00Z",
+    "nextUpdate": "2026-12-17T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "neutral",
+      "subdivision": "minus",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -30,20 +30,19 @@
     ],
     "problems": [
      {
-      "type": "wind_slab",
+      "type": "no_distinct_avalanche_problem",
       "level": 2,
       "aspects": [
        "N",
        "NE",
        "E",
-       "SE",
        "W",
        "NW"
       ],
-      "lower": 1800,
+      "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "The older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches, including medium-sized ones. \n Backcountry touring and other off-piste activities call for careful route selection."
+      "comment": "Backcountry tourers can release avalanches in isolated cases, including medium-sized ones. Caution is to be exercised in particular on very steep shady slopes, as well as in little used backcountry terrain."
      },
      {
       "type": "gliding_snow",
@@ -61,26 +60,26 @@
       "comment": "More gliding avalanches are to be expected. These can in some cases reach large size. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
-    "snowpack": "Snow depths are above average for the time of year. With new snow and westerly to northwesterly wind, wind slabs that are prone to triggering have formed. Last week's snow is lying especially on shady slopes on a weak layer at the transition to old snow. Here fractures are still possible, especially where the snow cover is shallow. The deep weak layers at the snow base are mostly well covered. \nWith the marked warming and incoming solar radiation, the snow surface on steep sunny slopes will become moist as the day progresses. In addition, gliding avalanche activity will increase again.",
+    "snowpack": "At intermediate altitudes the snowpack became increasingly wet with incoming solar radiation and warmth. Below 1300 m there is generally only a little snow or no snow at all.",
     "travelAdvisory": "",
-    "tendency": "Dry avalanches\nThe older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches, including medium-sized ones. \n Backcountry touring and other off-piste activities call for careful route selection.\nWet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-16T12:00:00Z",
+    "measuredAt": "2026-12-16T21:30:00Z",
     "historyHours": 24,
-    "snowDepth": 74,
+    "snowDepth": 73.6,
     "newSnow24": 2.5,
-    "depthChange24": -0.1,
+    "depthChange24": -1.8,
     "depthChange72": null,
-    "airTemp": 9.3,
-    "windMean": 0.8,
-    "windGust": 3.1,
-    "windDir": 209.4,
-    "windGustMax24": 5
+    "airTemp": 5.4,
+    "windMean": 0.6,
+    "windGust": 3.3,
+    "windDir": 200.3,
+    "windGustMax24": 4.7
    },
    "stationCandidates": [
     "CHA3",
@@ -97,16 +96,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-16T07:00:00Z",
-    "validFrom": "2026-12-16T07:00:00Z",
-    "validTo": "2026-12-16T16:00:00Z",
-    "nextUpdate": "2026-12-16T16:00:00Z",
+    "publicationTime": "2026-12-16T16:00:00Z",
+    "validFrom": "2026-12-16T16:00:00Z",
+    "validTo": "2026-12-17T16:00:00Z",
+    "nextUpdate": "2026-12-17T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "plus",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -121,15 +120,14 @@
        "NE",
        "E",
        "SE",
-       "S",
        "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection."
+      "comment": "Avalanches can be released in deeper layers in isolated cases. Mostly they are medium-sized. \n In addition mostly small wind slabs will form at elevated altitudes as the day progresses. These are to be evaluated with care and prudence in steep terrain. \n Backcountry touring calls for careful route selection."
      },
      {
       "type": "gliding_snow",
@@ -147,26 +145,26 @@
       "comment": "More gliding avalanches are to be expected. These can in some cases reach large size. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
-    "snowpack": "Snow depths are above average for the time of year. With new snow and westerly to northwesterly wind, wind slabs that are prone to triggering have formed. Last week's snow is lying especially on shady slopes on a weak layer at the transition to old snow. Here fractures are still possible, especially where the snow cover is shallow. The deep weak layers at the snow base are mostly well covered. \nWith the marked warming and incoming solar radiation, the snow surface on steep sunny slopes will become moist as the day progresses. In addition, gliding avalanche activity will increase again.",
+    "snowpack": "A faceted, soft weak layer is present in the middle part of the snowpack on west-, north- and east-facing slopes above the tree line. In this layer, avalanches have been released by people in isolated cases in recent days. Avalanche releases by people are still possible in isolated cases. \nWith the incoming solar radiation and the mild temperatures, the snow surface was moistened during the day up to high altitude. Overnight to Thursday, a breakable melt-freeze crust will form as a result.\nGliding avalanches are still to be expected.",
     "travelAdvisory": "",
-    "tendency": "Dry avalanches\nThe fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection.\nWet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible."
+    "tendency": "The danger of dry avalanches will increase. Avalanches can be released in the old snowpack by a single winter sport participant. They can reach dangerously large size. Backcountry touring calls for experience in the assessment of avalanche danger and caution."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-16T12:00:00Z",
+    "measuredAt": "2026-12-16T21:30:00Z",
     "historyHours": 24,
-    "snowDepth": 74,
+    "snowDepth": 73.6,
     "newSnow24": 2.5,
-    "depthChange24": -0.1,
+    "depthChange24": -1.8,
     "depthChange72": null,
-    "airTemp": 9.3,
-    "windMean": 0.8,
-    "windGust": 3.1,
-    "windDir": 209.4,
-    "windGustMax24": 5
+    "airTemp": 5.4,
+    "windMean": 0.6,
+    "windGust": 3.3,
+    "windDir": 200.3,
+    "windGustMax24": 4.7
    },
    "stationCandidates": [
     "CHA3",
@@ -183,16 +181,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-16T07:00:00Z",
-    "validFrom": "2026-12-16T07:00:00Z",
-    "validTo": "2026-12-16T16:00:00Z",
-    "nextUpdate": "2026-12-16T16:00:00Z",
+    "publicationTime": "2026-12-16T16:00:00Z",
+    "validFrom": "2026-12-16T16:00:00Z",
+    "validTo": "2026-12-17T16:00:00Z",
+    "nextUpdate": "2026-12-17T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "plus",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -207,15 +205,14 @@
        "NE",
        "E",
        "SE",
-       "S",
        "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection."
+      "comment": "Avalanches can be released in deeper layers in isolated cases. Mostly they are medium-sized. \n In addition mostly small wind slabs will form at elevated altitudes as the day progresses. These are to be evaluated with care and prudence in steep terrain. \n Backcountry touring calls for careful route selection."
      },
      {
       "type": "gliding_snow",
@@ -233,25 +230,25 @@
       "comment": "More gliding avalanches are to be expected. These can in some cases reach large size. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
-    "snowpack": "Snow depths are above average for the time of year. With new snow and westerly to northwesterly wind, wind slabs that are prone to triggering have formed. Last week's snow is lying especially on shady slopes on a weak layer at the transition to old snow. Here fractures are still possible, especially where the snow cover is shallow. The deep weak layers at the snow base are mostly well covered. \nWith the marked warming and incoming solar radiation, the snow surface on steep sunny slopes will become moist as the day progresses. In addition, gliding avalanche activity will increase again.",
+    "snowpack": "A faceted, soft weak layer is present in the middle part of the snowpack on west-, north- and east-facing slopes above the tree line. In this layer, avalanches have been released by people in isolated cases in recent days. Avalanche releases by people are still possible in isolated cases. \nWith the incoming solar radiation and the mild temperatures, the snow surface was moistened during the day up to high altitude. Overnight to Thursday, a breakable melt-freeze crust will form as a result.\nGliding avalanches are still to be expected.",
     "travelAdvisory": "",
-    "tendency": "Dry avalanches\nThe fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection.\nWet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible."
+    "tendency": "The danger of dry avalanches will increase. Avalanches can be released in the old snowpack by a single winter sport participant. They can reach dangerously large size. Backcountry touring calls for experience in the assessment of avalanche danger and caution."
    },
    "station": {
     "code": "CHA2",
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-16T12:00:00Z",
+    "measuredAt": "2026-12-16T21:30:00Z",
     "historyHours": 24,
-    "snowDepth": 125.5,
+    "snowDepth": 125.4,
     "newSnow24": 0,
-    "depthChange24": -4.1,
+    "depthChange24": -3.4,
     "depthChange72": null,
-    "airTemp": 5.4,
-    "windMean": 2,
-    "windGust": 7.7,
-    "windDir": 216.5,
+    "airTemp": 4.8,
+    "windMean": 2.3,
+    "windGust": 5.8,
+    "windDir": 220.3,
     "windGustMax24": 14
    },
    "stationCandidates": [
@@ -269,16 +266,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-16T07:00:00Z",
-    "validFrom": "2026-12-16T07:00:00Z",
-    "validTo": "2026-12-16T16:00:00Z",
-    "nextUpdate": "2026-12-16T16:00:00Z",
+    "publicationTime": "2026-12-16T16:00:00Z",
+    "validFrom": "2026-12-16T16:00:00Z",
+    "validTo": "2026-12-17T16:00:00Z",
+    "nextUpdate": "2026-12-17T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "plus",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -293,15 +290,14 @@
        "NE",
        "E",
        "SE",
-       "S",
        "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection."
+      "comment": "Avalanches can be released in deeper layers in isolated cases. Mostly they are medium-sized. \n In addition mostly small wind slabs will form at elevated altitudes as the day progresses. These are to be evaluated with care and prudence in steep terrain. \n Backcountry touring calls for careful route selection."
      },
      {
       "type": "gliding_snow",
@@ -319,26 +315,26 @@
       "comment": "More gliding avalanches are to be expected. These can in some cases reach large size. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
-    "snowpack": "Snow depths are above average for the time of year. With new snow and westerly to northwesterly wind, wind slabs that are prone to triggering have formed. Last week's snow is lying especially on shady slopes on a weak layer at the transition to old snow. Here fractures are still possible, especially where the snow cover is shallow. The deep weak layers at the snow base are mostly well covered. \nWith the marked warming and incoming solar radiation, the snow surface on steep sunny slopes will become moist as the day progresses. In addition, gliding avalanche activity will increase again.",
+    "snowpack": "A faceted, soft weak layer is present in the middle part of the snowpack on west-, north- and east-facing slopes above the tree line. In this layer, avalanches have been released by people in isolated cases in recent days. Avalanche releases by people are still possible in isolated cases. \nWith the incoming solar radiation and the mild temperatures, the snow surface was moistened during the day up to high altitude. Overnight to Thursday, a breakable melt-freeze crust will form as a result.\nGliding avalanches are still to be expected.",
     "travelAdvisory": "",
-    "tendency": "Dry avalanches\nThe fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection.\nWet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible."
+    "tendency": "The danger of dry avalanches will increase. Avalanches can be released in the old snowpack by a single winter sport participant. They can reach dangerously large size. Backcountry touring calls for experience in the assessment of avalanche danger and caution."
    },
    "station": {
     "code": "DIA2",
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-16T12:00:00Z",
+    "measuredAt": "2026-12-16T21:30:00Z",
     "historyHours": 24,
-    "snowDepth": 161.2,
+    "snowDepth": 159.8,
     "newSnow24": 20.4,
-    "depthChange24": -5,
+    "depthChange24": -3.8,
     "depthChange72": null,
-    "airTemp": 4.6,
-    "windMean": 1.9,
-    "windGust": 3.5,
-    "windDir": 202.7,
-    "windGustMax24": 8
+    "airTemp": 2.1,
+    "windMean": 2.6,
+    "windGust": 6,
+    "windDir": 217.9,
+    "windGustMax24": 11.4
    },
    "stationCandidates": [
     "DIA2",
@@ -355,16 +351,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-16T07:00:00Z",
-    "validFrom": "2026-12-16T07:00:00Z",
-    "validTo": "2026-12-16T16:00:00Z",
-    "nextUpdate": "2026-12-16T16:00:00Z",
+    "publicationTime": "2026-12-16T16:00:00Z",
+    "validFrom": "2026-12-16T16:00:00Z",
+    "validTo": "2026-12-17T16:00:00Z",
+    "nextUpdate": "2026-12-17T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "neutral",
+      "subdivision": "minus",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -372,20 +368,19 @@
     ],
     "problems": [
      {
-      "type": "wind_slab",
+      "type": "no_distinct_avalanche_problem",
       "level": 2,
       "aspects": [
        "N",
        "NE",
        "E",
-       "SE",
        "W",
        "NW"
       ],
-      "lower": 1800,
+      "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "The older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches, including medium-sized ones. \n Backcountry touring and other off-piste activities call for careful route selection."
+      "comment": "Backcountry tourers can release avalanches in isolated cases, including medium-sized ones. Caution is to be exercised in particular on very steep shady slopes, as well as in little used backcountry terrain."
      },
      {
       "type": "gliding_snow",
@@ -403,25 +398,25 @@
       "comment": "More gliding avalanches are to be expected. These can in some cases reach large size. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
-    "snowpack": "Snow depths are above average for the time of year. With new snow and westerly to northwesterly wind, wind slabs that are prone to triggering have formed. Last week's snow is lying especially on shady slopes on a weak layer at the transition to old snow. Here fractures are still possible, especially where the snow cover is shallow. The deep weak layers at the snow base are mostly well covered. \nWith the marked warming and incoming solar radiation, the snow surface on steep sunny slopes will become moist as the day progresses. In addition, gliding avalanche activity will increase again.",
+    "snowpack": "At intermediate altitudes the snowpack became increasingly wet with incoming solar radiation and warmth. Below 1300 m there is generally only a little snow or no snow at all.",
     "travelAdvisory": "",
-    "tendency": "Dry avalanches\nThe older wind slabs are in some cases still prone to triggering. Winter sport participants can release avalanches, including medium-sized ones. \n Backcountry touring and other off-piste activities call for careful route selection.\nWet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible."
+    "tendency": "Individual avalanche prone locations for dry avalanches are to be found in particular on very steep slopes. Apart from the danger of being buried, restraint should be exercised as well in view of the danger of avalanches sweeping people along and giving rise to falls."
    },
    "station": {
     "code": "CHA2",
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-12-16T12:00:00Z",
+    "measuredAt": "2026-12-16T21:30:00Z",
     "historyHours": 24,
-    "snowDepth": 125.5,
+    "snowDepth": 125.4,
     "newSnow24": 0,
-    "depthChange24": -4.1,
+    "depthChange24": -3.4,
     "depthChange72": null,
-    "airTemp": 5.4,
-    "windMean": 2,
-    "windGust": 7.7,
-    "windDir": 216.5,
+    "airTemp": 4.8,
+    "windMean": 2.3,
+    "windGust": 5.8,
+    "windDir": 220.3,
     "windGustMax24": 14
    },
    "stationCandidates": [
@@ -439,16 +434,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-16T07:00:00Z",
-    "validFrom": "2026-12-16T07:00:00Z",
-    "validTo": "2026-12-16T16:00:00Z",
-    "nextUpdate": "2026-12-16T16:00:00Z",
+    "publicationTime": "2026-12-16T16:00:00Z",
+    "validFrom": "2026-12-16T16:00:00Z",
+    "validTo": "2026-12-17T16:00:00Z",
+    "nextUpdate": "2026-12-17T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 2,
       "value": "moderate",
-      "subdivision": "plus",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -463,15 +458,14 @@
        "NE",
        "E",
        "SE",
-       "S",
        "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "The fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection."
+      "comment": "Avalanches can be released in deeper layers in isolated cases. Mostly they are medium-sized. \n In addition mostly small wind slabs will form at elevated altitudes as the day progresses. These are to be evaluated with care and prudence in steep terrain. \n Backcountry touring calls for careful route selection."
      },
      {
       "type": "gliding_snow",
@@ -489,26 +483,26 @@
       "comment": "More gliding avalanches are to be expected. These can in some cases reach large size. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
-    "snowpack": "Snow depths are above average for the time of year. With new snow and westerly to northwesterly wind, wind slabs that are prone to triggering have formed. Last week's snow is lying especially on shady slopes on a weak layer at the transition to old snow. Here fractures are still possible, especially where the snow cover is shallow. The deep weak layers at the snow base are mostly well covered. \nWith the marked warming and incoming solar radiation, the snow surface on steep sunny slopes will become moist as the day progresses. In addition, gliding avalanche activity will increase again.",
+    "snowpack": "A faceted, soft weak layer is present in the middle part of the snowpack on west-, north- and east-facing slopes above the tree line. In this layer, avalanches have been released by people in isolated cases in recent days. Avalanche releases by people are still possible in isolated cases. \nWith the incoming solar radiation and the mild temperatures, the snow surface was moistened during the day up to high altitude. Overnight to Thursday, a breakable melt-freeze crust will form as a result.\nGliding avalanches are still to be expected.",
     "travelAdvisory": "",
-    "tendency": "Dry avalanches\nThe fresh and older wind slabs are lying on top of a weakly bonded old snowpack. Backcountry tourers or freeriders can release avalanches in some places. Mostly the avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for defensive route selection.\nWet-snow avalanches\nGliding avalanches are possible at any time. Areas with glide cracks are to be avoided as far as possible."
+    "tendency": "The danger of dry avalanches will increase. Avalanches can be released in the old snowpack by a single winter sport participant. They can reach dangerously large size. Backcountry touring calls for experience in the assessment of avalanche danger and caution."
    },
    "station": {
     "code": "ILI2",
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-16T12:00:00Z",
-    "historyHours": 24,
-    "snowDepth": 74.9,
+    "measuredAt": "2026-12-16T21:00:00Z",
+    "historyHours": 23,
+    "snowDepth": 75.1,
     "newSnow24": 0,
-    "depthChange24": -2.4,
+    "depthChange24": -1.9,
     "depthChange72": null,
-    "airTemp": 7.3,
-    "windMean": 1.7,
-    "windGust": 7,
-    "windDir": 284.2,
-    "windGustMax24": 11.6
+    "airTemp": 6.9,
+    "windMean": 4.7,
+    "windGust": 14.1,
+    "windDir": 227.6,
+    "windGustMax24": 14.1
    },
    "stationCandidates": [
     "ILI2",
