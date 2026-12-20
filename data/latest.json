@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T01:49:22.391Z",
+ "generatedAt": "2026-12-20T07:55:54.550Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,10 +13,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-19T16:00:00Z",
-    "validFrom": "2026-12-19T16:00:00Z",
+    "publicationTime": "2026-12-20T07:00:00Z",
+    "validFrom": "2026-12-20T07:00:00Z",
     "validTo": "2026-12-20T16:00:00Z",
-    "nextUpdate": "2026-12-20T07:00:00Z",
+    "nextUpdate": "2026-12-20T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -43,7 +43,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs will form by the early morning. They are in some cases prone to triggering. Even single snow sport participants can release avalanches in some places. Avalanches can reach medium size. Defensive route selection is recommended."
+      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs formed. They are in some cases prone to triggering. Even single snow sport participants can release avalanches in some places. Avalanches can reach medium size. Careful route selection is recommended."
      }
     ],
     "snowpack": "The snow layering is favourable. The wind slabs are being deposited on a melt-freeze crust up to high altitude. Below 1300 m there is no snow or only very little snow.",
@@ -55,13 +55,13 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-20T01:30:00Z",
+    "measuredAt": "2026-12-20T07:30:00Z",
     "historyHours": 24,
-    "snowDepth": 90.4,
+    "snowDepth": 95.3,
     "newSnow24": 0,
-    "depthChange24": 19.7,
+    "depthChange24": 24.8,
     "depthChange72": null,
-    "airTemp": -1.3,
+    "airTemp": -1.8,
     "windMean": 0,
     "windGust": 0,
     "windDir": 0,
@@ -82,10 +82,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-19T16:00:00Z",
-    "validFrom": "2026-12-19T16:00:00Z",
+    "publicationTime": "2026-12-20T07:00:00Z",
+    "validFrom": "2026-12-20T07:00:00Z",
     "validTo": "2026-12-20T16:00:00Z",
-    "nextUpdate": "2026-12-20T07:00:00Z",
+    "nextUpdate": "2026-12-20T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -112,7 +112,7 @@
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs will form by the early morning over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs formed over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
      }
     ],
     "snowpack": "The snow layering is mostly favourable. Above the tree line the snowpack is often shaped by the wind. On Sunday, new and wind-drifted snow will be deposited onto a melt-freeze crust up to high altitude. Faceted layers deeper in the snowpack can still be disturbed by people only in isolated cases at places where the snow cover is shallow or at transitions from little to a lot of snow. However, no avalanche releases in this weak layer have been reported in recent days.",
@@ -124,13 +124,13 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-20T01:30:00Z",
+    "measuredAt": "2026-12-20T07:30:00Z",
     "historyHours": 24,
-    "snowDepth": 90.4,
+    "snowDepth": 95.3,
     "newSnow24": 0,
-    "depthChange24": 19.7,
+    "depthChange24": 24.8,
     "depthChange72": null,
-    "airTemp": -1.3,
+    "airTemp": -1.8,
     "windMean": 0,
     "windGust": 0,
     "windDir": 0,
@@ -151,10 +151,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-19T16:00:00Z",
-    "validFrom": "2026-12-19T16:00:00Z",
+    "publicationTime": "2026-12-20T07:00:00Z",
+    "validFrom": "2026-12-20T07:00:00Z",
     "validTo": "2026-12-20T16:00:00Z",
-    "nextUpdate": "2026-12-20T07:00:00Z",
+    "nextUpdate": "2026-12-20T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -181,7 +181,7 @@
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs will form by the early morning over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs formed over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
      }
     ],
     "snowpack": "The snow layering is mostly favourable. Above the tree line the snowpack is often shaped by the wind. On Sunday, new and wind-drifted snow will be deposited onto a melt-freeze crust up to high altitude. Faceted layers deeper in the snowpack can still be disturbed by people only in isolated cases at places where the snow cover is shallow or at transitions from little to a lot of snow. However, no avalanche releases in this weak layer have been reported in recent days.",
@@ -193,17 +193,17 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-20T01:30:00Z",
+    "measuredAt": "2026-12-20T07:30:00Z",
     "historyHours": 24,
-    "snowDepth": 139.1,
+    "snowDepth": 140.8,
     "newSnow24": 0,
-    "depthChange24": 18.8,
+    "depthChange24": 21,
     "depthChange72": null,
-    "airTemp": -3.4,
-    "windMean": 3.2,
-    "windGust": 6.6,
-    "windDir": 252.5,
-    "windGustMax24": 16.4
+    "airTemp": -5.3,
+    "windMean": 1,
+    "windGust": 6.9,
+    "windDir": 167.7,
+    "windGustMax24": 15.2
    },
    "stationCandidates": [
     "CHA2",
@@ -220,10 +220,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-19T16:00:00Z",
-    "validFrom": "2026-12-19T16:00:00Z",
+    "publicationTime": "2026-12-20T07:00:00Z",
+    "validFrom": "2026-12-20T07:00:00Z",
     "validTo": "2026-12-20T16:00:00Z",
-    "nextUpdate": "2026-12-20T07:00:00Z",
+    "nextUpdate": "2026-12-20T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -250,7 +250,7 @@
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs will form by the early morning over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs formed over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
      }
     ],
     "snowpack": "The snow layering is mostly favourable. Above the tree line the snowpack is often shaped by the wind. On Sunday, new and wind-drifted snow will be deposited onto a melt-freeze crust up to high altitude. Faceted layers deeper in the snowpack can still be disturbed by people only in isolated cases at places where the snow cover is shallow or at transitions from little to a lot of snow. However, no avalanche releases in this weak layer have been reported in recent days.",
@@ -262,17 +262,17 @@
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-20T01:30:00Z",
+    "measuredAt": "2026-12-20T07:30:00Z",
     "historyHours": 24,
-    "snowDepth": 173.1,
+    "snowDepth": 177.4,
     "newSnow24": 0,
-    "depthChange24": 17.6,
+    "depthChange24": 22.4,
     "depthChange72": null,
-    "airTemp": -5.5,
-    "windMean": 2.3,
-    "windGust": 4.2,
-    "windDir": 140.6,
-    "windGustMax24": 11.9
+    "airTemp": -7.1,
+    "windMean": 0.6,
+    "windGust": 3.8,
+    "windDir": 68,
+    "windGustMax24": 11.4
    },
    "stationCandidates": [
     "DIA2",
@@ -289,10 +289,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-19T16:00:00Z",
-    "validFrom": "2026-12-19T16:00:00Z",
+    "publicationTime": "2026-12-20T07:00:00Z",
+    "validFrom": "2026-12-20T07:00:00Z",
     "validTo": "2026-12-20T16:00:00Z",
-    "nextUpdate": "2026-12-20T07:00:00Z",
+    "nextUpdate": "2026-12-20T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -319,7 +319,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs will form by the early morning. They are in some cases prone to triggering. Even single snow sport participants can release avalanches in some places. Avalanches can reach medium size. Defensive route selection is recommended."
+      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs formed. They are in some cases prone to triggering. Even single snow sport participants can release avalanches in some places. Avalanches can reach medium size. Careful route selection is recommended."
      }
     ],
     "snowpack": "The snow layering is favourable. The wind slabs are being deposited on a melt-freeze crust up to high altitude. Below 1300 m there is no snow or only very little snow.",
@@ -331,17 +331,17 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-12-20T01:30:00Z",
+    "measuredAt": "2026-12-20T07:30:00Z",
     "historyHours": 24,
-    "snowDepth": 139.1,
+    "snowDepth": 140.8,
     "newSnow24": 0,
-    "depthChange24": 18.8,
+    "depthChange24": 21,
     "depthChange72": null,
-    "airTemp": -3.4,
-    "windMean": 3.2,
-    "windGust": 6.6,
-    "windDir": 252.5,
-    "windGustMax24": 16.4
+    "airTemp": -5.3,
+    "windMean": 1,
+    "windGust": 6.9,
+    "windDir": 167.7,
+    "windGustMax24": 15.2
    },
    "stationCandidates": [
     "CHA2",
@@ -358,10 +358,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-19T16:00:00Z",
-    "validFrom": "2026-12-19T16:00:00Z",
+    "publicationTime": "2026-12-20T07:00:00Z",
+    "validFrom": "2026-12-20T07:00:00Z",
     "validTo": "2026-12-20T16:00:00Z",
-    "nextUpdate": "2026-12-20T07:00:00Z",
+    "nextUpdate": "2026-12-20T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -388,7 +388,7 @@
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs will form by the early morning over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a sometimes strong southwesterly wind, wind slabs formed over a wide area. Even single snow sport participants can release avalanches easily. Avalanches can reach quite a large size. Experience in the assessment of avalanche danger is important."
      }
     ],
     "snowpack": "The snow layering is mostly favourable. Above the tree line the snowpack is often shaped by the wind. On Sunday, new and wind-drifted snow will be deposited onto a melt-freeze crust up to high altitude. Faceted layers deeper in the snowpack can still be disturbed by people only in isolated cases at places where the snow cover is shallow or at transitions from little to a lot of snow. However, no avalanche releases in this weak layer have been reported in recent days.",
@@ -400,16 +400,16 @@
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-20T01:30:00Z",
+    "measuredAt": "2026-12-20T07:30:00Z",
     "historyHours": 24,
-    "snowDepth": 95.2,
+    "snowDepth": 96.5,
     "newSnow24": 0,
-    "depthChange24": 22.4,
+    "depthChange24": 24,
     "depthChange72": null,
-    "airTemp": -2.6,
-    "windMean": 0.4,
-    "windGust": 2.1,
-    "windDir": 184.9,
+    "airTemp": -4,
+    "windMean": 4,
+    "windGust": 11.4,
+    "windDir": 220.2,
     "windGustMax24": 19.7
    },
    "stationCandidates": [
