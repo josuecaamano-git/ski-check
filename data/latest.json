@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:54:35.350Z",
+ "generatedAt": "2026-12-26T09:44:15.938Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,10 +13,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-25T16:00:00Z",
-    "validFrom": "2026-12-25T16:00:00Z",
+    "publicationTime": "2026-12-26T07:00:00Z",
+    "validFrom": "2026-12-26T07:00:00Z",
     "validTo": "2026-12-26T16:00:00Z",
-    "nextUpdate": "2026-12-26T07:00:00Z",
+    "nextUpdate": "2026-12-26T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -63,7 +63,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      },
      {
       "type": "wet_snow",
@@ -81,7 +81,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
     "snowpack": "Below approximately 2200 m a crust will form on the snow surface overnight to Saturday. This will soften during the day on steep south-facing slopes due to warmth and incoming radiation. Above approximately 2200 m, instabilities are present especially in the near-surface snow layers. Otherwise the snow layering is favourable.\nBelow approximately 1500 m there is only very little or no snow.",
@@ -93,16 +93,16 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-26T02:30:00Z",
+    "measuredAt": "2026-12-26T09:30:00Z",
     "historyHours": 24,
-    "snowDepth": 82.1,
+    "snowDepth": 80.5,
     "newSnow24": 4.2,
-    "depthChange24": -4.2,
+    "depthChange24": -5.7,
     "depthChange72": null,
-    "airTemp": 3.7,
+    "airTemp": 5.6,
     "windMean": 0.2,
     "windGust": 1.7,
-    "windDir": 325.9,
+    "windDir": 3.8,
     "windGustMax24": 7.2
    },
    "stationCandidates": [
@@ -120,10 +120,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-25T16:00:00Z",
-    "validFrom": "2026-12-25T16:00:00Z",
+    "publicationTime": "2026-12-26T07:00:00Z",
+    "validFrom": "2026-12-26T07:00:00Z",
     "validTo": "2026-12-26T16:00:00Z",
-    "nextUpdate": "2026-12-26T07:00:00Z",
+    "nextUpdate": "2026-12-26T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -170,7 +170,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      },
      {
       "type": "wet_snow",
@@ -188,7 +188,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
     "snowpack": "Below approximately 2200 m, a crust will form on the snow surface overnight to Saturday. During the day, this will soften with warmth and incoming radiation on steep south-facing slopes. Above approximately 2200 m, instabilities are present in the near-surface snow layers. In faceted layers deeper in the snowpack, persons can trigger fractures in isolated cases, especially still in places where the snow cover is shallow or at transitions from shallow to deep snow.",
@@ -200,16 +200,16 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-26T02:30:00Z",
+    "measuredAt": "2026-12-26T09:30:00Z",
     "historyHours": 24,
-    "snowDepth": 82.1,
+    "snowDepth": 80.5,
     "newSnow24": 4.2,
-    "depthChange24": -4.2,
+    "depthChange24": -5.7,
     "depthChange72": null,
-    "airTemp": 3.7,
+    "airTemp": 5.6,
     "windMean": 0.2,
     "windGust": 1.7,
-    "windDir": 325.9,
+    "windDir": 3.8,
     "windGustMax24": 7.2
    },
    "stationCandidates": [
@@ -227,10 +227,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-25T16:00:00Z",
-    "validFrom": "2026-12-25T16:00:00Z",
+    "publicationTime": "2026-12-26T07:00:00Z",
+    "validFrom": "2026-12-26T07:00:00Z",
     "validTo": "2026-12-26T16:00:00Z",
-    "nextUpdate": "2026-12-26T07:00:00Z",
+    "nextUpdate": "2026-12-26T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -277,7 +277,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      },
      {
       "type": "wet_snow",
@@ -295,7 +295,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
     "snowpack": "Below approximately 2200 m, a crust will form on the snow surface overnight to Saturday. During the day, this will soften with warmth and incoming radiation on steep south-facing slopes. Above approximately 2200 m, instabilities are present in the near-surface snow layers. In faceted layers deeper in the snowpack, persons can trigger fractures in isolated cases, especially still in places where the snow cover is shallow or at transitions from shallow to deep snow.",
@@ -307,16 +307,16 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-26T02:30:00Z",
+    "measuredAt": "2026-12-26T09:30:00Z",
     "historyHours": 24,
-    "snowDepth": 128.2,
+    "snowDepth": 125.6,
     "newSnow24": 6.1,
     "depthChange24": -5.7,
     "depthChange72": null,
-    "airTemp": 3.6,
+    "airTemp": 8.8,
     "windMean": 5.2,
-    "windGust": 7.9,
-    "windDir": 21.1,
+    "windGust": 6.3,
+    "windDir": 24.8,
     "windGustMax24": 15.2
    },
    "stationCandidates": [
@@ -334,10 +334,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-25T16:00:00Z",
-    "validFrom": "2026-12-25T16:00:00Z",
+    "publicationTime": "2026-12-26T07:00:00Z",
+    "validFrom": "2026-12-26T07:00:00Z",
     "validTo": "2026-12-26T16:00:00Z",
-    "nextUpdate": "2026-12-26T07:00:00Z",
+    "nextUpdate": "2026-12-26T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -384,7 +384,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      },
      {
       "type": "wet_snow",
@@ -402,7 +402,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
     "snowpack": "Below approximately 2200 m, a crust will form on the snow surface overnight to Saturday. During the day, this will soften with warmth and incoming radiation on steep south-facing slopes. Above approximately 2200 m, instabilities are present in the near-surface snow layers. In faceted layers deeper in the snowpack, persons can trigger fractures in isolated cases, especially still in places where the snow cover is shallow or at transitions from shallow to deep snow.",
@@ -414,16 +414,16 @@
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-26T02:30:00Z",
+    "measuredAt": "2026-12-26T09:30:00Z",
     "historyHours": 24,
-    "snowDepth": 177.2,
+    "snowDepth": 175.5,
     "newSnow24": 10.8,
-    "depthChange24": -3.6,
+    "depthChange24": -5.1,
     "depthChange72": null,
-    "airTemp": 2.9,
-    "windMean": 7.2,
-    "windGust": 12.2,
-    "windDir": 39.5,
+    "airTemp": 8.3,
+    "windMean": 1.8,
+    "windGust": 4.4,
+    "windDir": 7.2,
     "windGustMax24": 20.2
    },
    "stationCandidates": [
@@ -441,10 +441,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-25T16:00:00Z",
-    "validFrom": "2026-12-25T16:00:00Z",
+    "publicationTime": "2026-12-26T07:00:00Z",
+    "validFrom": "2026-12-26T07:00:00Z",
     "validTo": "2026-12-26T16:00:00Z",
-    "nextUpdate": "2026-12-26T07:00:00Z",
+    "nextUpdate": "2026-12-26T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -491,7 +491,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      },
      {
       "type": "wet_snow",
@@ -509,7 +509,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
     "snowpack": "Below approximately 2200 m a crust will form on the snow surface overnight to Saturday. This will soften during the day on steep south-facing slopes due to warmth and incoming radiation. Above approximately 2200 m, instabilities are present especially in the near-surface snow layers. Otherwise the snow layering is favourable.\nBelow approximately 1500 m there is only very little or no snow.",
@@ -521,16 +521,16 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-12-26T02:30:00Z",
+    "measuredAt": "2026-12-26T09:30:00Z",
     "historyHours": 24,
-    "snowDepth": 128.2,
+    "snowDepth": 125.6,
     "newSnow24": 6.1,
     "depthChange24": -5.7,
     "depthChange72": null,
-    "airTemp": 3.6,
+    "airTemp": 8.8,
     "windMean": 5.2,
-    "windGust": 7.9,
-    "windDir": 21.1,
+    "windGust": 6.3,
+    "windDir": 24.8,
     "windGustMax24": 15.2
    },
    "stationCandidates": [
@@ -548,10 +548,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-25T16:00:00Z",
-    "validFrom": "2026-12-25T16:00:00Z",
+    "publicationTime": "2026-12-26T07:00:00Z",
+    "validFrom": "2026-12-26T07:00:00Z",
     "validTo": "2026-12-26T16:00:00Z",
-    "nextUpdate": "2026-12-26T07:00:00Z",
+    "nextUpdate": "2026-12-26T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -598,7 +598,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      },
      {
       "type": "wet_snow",
@@ -616,7 +616,7 @@
       "lower": null,
       "upper": 2400,
       "period": "all_day",
-      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. Mostly these are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of warming during the day and solar radiation more moist snow slides are to be expected. In addition gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m. Mostly gliding avalanches are medium-sized. Areas with glide cracks are to be avoided as far as possible."
      }
     ],
     "snowpack": "Below approximately 2200 m, a crust will form on the snow surface overnight to Saturday. During the day, this will soften with warmth and incoming radiation on steep south-facing slopes. Above approximately 2200 m, instabilities are present in the near-surface snow layers. In faceted layers deeper in the snowpack, persons can trigger fractures in isolated cases, especially still in places where the snow cover is shallow or at transitions from shallow to deep snow.",
@@ -628,17 +628,17 @@
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-26T01:30:00Z",
-    "historyHours": 23,
-    "snowDepth": 87.2,
+    "measuredAt": "2026-12-26T09:30:00Z",
+    "historyHours": 24,
+    "snowDepth": 85.9,
     "newSnow24": 2.1,
-    "depthChange24": -4.1,
+    "depthChange24": -4.7,
     "depthChange72": null,
-    "airTemp": 5.6,
-    "windMean": 4.4,
+    "airTemp": 7.4,
+    "windMean": 5.1,
     "windGust": 7.4,
-    "windDir": 349,
-    "windGustMax24": 9.9
+    "windDir": 335.6,
+    "windGustMax24": 11
    },
    "stationCandidates": [
     "ILI2",
