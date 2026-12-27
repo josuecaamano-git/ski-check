@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T14:26:47.268Z",
+ "generatedAt": "2026-12-27T19:37:53.282Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,10 +13,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-27T07:00:00Z",
-    "validFrom": "2026-12-27T07:00:00Z",
-    "validTo": "2026-12-27T16:00:00Z",
-    "nextUpdate": "2026-12-27T16:00:00Z",
+    "publicationTime": "2026-12-27T16:00:00Z",
+    "validFrom": "2026-12-27T16:00:00Z",
+    "validTo": "2026-12-28T16:00:00Z",
+    "nextUpdate": "2026-12-28T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -45,28 +45,10 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of northwesterly wind, wind slabs formed in the last few days. The wind slabs can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W",
-       "NW"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "Gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m, as well as on east, south and west facing slopes below approximately 2400 m. Mostly they are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of new snow and northwesterly wind, mostly small wind slabs will form. These can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
      }
     ],
-    "snowpack": "Above approximately 2200 m, the near-surface layers are in some cases still prone to triggering, especially on shady slopes. On steep south-facing slopes, a crust will form on the snow surface overnight to Sunday.\nWith a little new snow, small wind slabs will form as the day progresses, especially adjacent to ridgelines. In deeper layers of the old snowpack, people can still release fractures only in isolated cases, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.",
+    "snowpack": "With a small amount of new snow, small wind slabs formed especially adjacent to ridgelines. In addition, above around 2200 m, near-surface layers are in some cases still prone to triggering, especially on shady slopes.\nIn deeper layers of the old snowpack, people can release fractures only in very isolated cases now, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.\nIndividual gliding avalanches are still possible.",
     "travelAdvisory": "",
     "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
    },
@@ -75,16 +57,16 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-27T14:00:00Z",
+    "measuredAt": "2026-12-27T19:30:00Z",
     "historyHours": 24,
-    "snowDepth": 25.4,
+    "snowDepth": 27.6,
     "newSnow24": 0,
-    "depthChange24": 3.6,
+    "depthChange24": 6.3,
     "depthChange72": null,
-    "airTemp": -2.8,
-    "windMean": 1.2,
-    "windGust": 2.4,
-    "windDir": 183,
+    "airTemp": -2.5,
+    "windMean": 0.7,
+    "windGust": 1.9,
+    "windDir": 129.9,
     "windGustMax24": 7.4
    },
    "stationCandidates": [
@@ -102,10 +84,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-27T07:00:00Z",
-    "validFrom": "2026-12-27T07:00:00Z",
-    "validTo": "2026-12-27T16:00:00Z",
-    "nextUpdate": "2026-12-27T16:00:00Z",
+    "publicationTime": "2026-12-27T16:00:00Z",
+    "validFrom": "2026-12-27T16:00:00Z",
+    "validTo": "2026-12-28T16:00:00Z",
+    "nextUpdate": "2026-12-28T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -134,28 +116,10 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of northwesterly wind, wind slabs formed in the last few days. The wind slabs can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W",
-       "NW"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "Gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m, as well as on east, south and west facing slopes below approximately 2400 m. Mostly they are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of new snow and northwesterly wind, mostly small wind slabs will form. These can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
      }
     ],
-    "snowpack": "Above approximately 2200 m, the near-surface layers are in some cases still prone to triggering, especially on shady slopes. On steep south-facing slopes, a crust will form on the snow surface overnight to Sunday.\nWith a little new snow, small wind slabs will form as the day progresses, especially adjacent to ridgelines. In deeper layers of the old snowpack, people can still release fractures only in isolated cases, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.",
+    "snowpack": "With a small amount of new snow, small wind slabs formed especially adjacent to ridgelines. In addition, above around 2200 m, near-surface layers are in some cases still prone to triggering, especially on shady slopes.\nIn deeper layers of the old snowpack, people can release fractures only in very isolated cases now, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.\nIndividual gliding avalanches are still possible.",
     "travelAdvisory": "",
     "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
    },
@@ -164,16 +128,16 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-27T14:00:00Z",
+    "measuredAt": "2026-12-27T19:30:00Z",
     "historyHours": 24,
-    "snowDepth": 25.4,
+    "snowDepth": 27.6,
     "newSnow24": 0,
-    "depthChange24": 3.6,
+    "depthChange24": 6.3,
     "depthChange72": null,
-    "airTemp": -2.8,
-    "windMean": 1.2,
-    "windGust": 2.4,
-    "windDir": 183,
+    "airTemp": -2.5,
+    "windMean": 0.7,
+    "windGust": 1.9,
+    "windDir": 129.9,
     "windGustMax24": 7.4
    },
    "stationCandidates": [
@@ -191,10 +155,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-27T07:00:00Z",
-    "validFrom": "2026-12-27T07:00:00Z",
-    "validTo": "2026-12-27T16:00:00Z",
-    "nextUpdate": "2026-12-27T16:00:00Z",
+    "publicationTime": "2026-12-27T16:00:00Z",
+    "validFrom": "2026-12-27T16:00:00Z",
+    "validTo": "2026-12-28T16:00:00Z",
+    "nextUpdate": "2026-12-28T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -223,28 +187,10 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of northwesterly wind, wind slabs formed in the last few days. The wind slabs can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W",
-       "NW"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "Gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m, as well as on east, south and west facing slopes below approximately 2400 m. Mostly they are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of new snow and northwesterly wind, mostly small wind slabs will form. These can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
      }
     ],
-    "snowpack": "Above approximately 2200 m, the near-surface layers are in some cases still prone to triggering, especially on shady slopes. On steep south-facing slopes, a crust will form on the snow surface overnight to Sunday.\nWith a little new snow, small wind slabs will form as the day progresses, especially adjacent to ridgelines. In deeper layers of the old snowpack, people can still release fractures only in isolated cases, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.",
+    "snowpack": "With a small amount of new snow, small wind slabs formed especially adjacent to ridgelines. In addition, above around 2200 m, near-surface layers are in some cases still prone to triggering, especially on shady slopes.\nIn deeper layers of the old snowpack, people can release fractures only in very isolated cases now, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.\nIndividual gliding avalanches are still possible.",
     "travelAdvisory": "",
     "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
    },
@@ -253,16 +199,16 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-27T14:00:00Z",
+    "measuredAt": "2026-12-27T19:30:00Z",
     "historyHours": 24,
-    "snowDepth": 130.8,
+    "snowDepth": 131.8,
     "newSnow24": 0,
-    "depthChange24": 6.7,
+    "depthChange24": 5.6,
     "depthChange72": null,
-    "airTemp": -6.4,
-    "windMean": 2.1,
-    "windGust": 5.1,
-    "windDir": 214.4,
+    "airTemp": -5,
+    "windMean": 0.6,
+    "windGust": 4,
+    "windDir": 1.2,
     "windGustMax24": 12.2
    },
    "stationCandidates": [
@@ -280,10 +226,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-27T07:00:00Z",
-    "validFrom": "2026-12-27T07:00:00Z",
-    "validTo": "2026-12-27T16:00:00Z",
-    "nextUpdate": "2026-12-27T16:00:00Z",
+    "publicationTime": "2026-12-27T16:00:00Z",
+    "validFrom": "2026-12-27T16:00:00Z",
+    "validTo": "2026-12-28T16:00:00Z",
+    "nextUpdate": "2026-12-28T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -312,28 +258,10 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of northwesterly wind, wind slabs formed in the last few days. The wind slabs can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W",
-       "NW"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "Gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m, as well as on east, south and west facing slopes below approximately 2400 m. Mostly they are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of new snow and northwesterly wind, mostly small wind slabs will form. These can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
      }
     ],
-    "snowpack": "Above approximately 2200 m, the near-surface layers are in some cases still prone to triggering, especially on shady slopes. On steep south-facing slopes, a crust will form on the snow surface overnight to Sunday.\nWith a little new snow, small wind slabs will form as the day progresses, especially adjacent to ridgelines. In deeper layers of the old snowpack, people can still release fractures only in isolated cases, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.",
+    "snowpack": "With a small amount of new snow, small wind slabs formed especially adjacent to ridgelines. In addition, above around 2200 m, near-surface layers are in some cases still prone to triggering, especially on shady slopes.\nIn deeper layers of the old snowpack, people can release fractures only in very isolated cases now, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.\nIndividual gliding avalanches are still possible.",
     "travelAdvisory": "",
     "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
    },
@@ -342,16 +270,16 @@
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-27T14:00:00Z",
+    "measuredAt": "2026-12-27T19:30:00Z",
     "historyHours": 24,
-    "snowDepth": 182.6,
+    "snowDepth": 185.4,
     "newSnow24": 2,
-    "depthChange24": 8,
+    "depthChange24": 11.2,
     "depthChange72": null,
-    "airTemp": -7.1,
-    "windMean": 3.3,
-    "windGust": 8.3,
-    "windDir": 304.4,
+    "airTemp": -6.6,
+    "windMean": 3,
+    "windGust": 7.8,
+    "windDir": 355.3,
     "windGustMax24": 15.9
    },
    "stationCandidates": [
@@ -369,10 +297,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-27T07:00:00Z",
-    "validFrom": "2026-12-27T07:00:00Z",
-    "validTo": "2026-12-27T16:00:00Z",
-    "nextUpdate": "2026-12-27T16:00:00Z",
+    "publicationTime": "2026-12-27T16:00:00Z",
+    "validFrom": "2026-12-27T16:00:00Z",
+    "validTo": "2026-12-28T16:00:00Z",
+    "nextUpdate": "2026-12-28T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -401,28 +329,10 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of northwesterly wind, wind slabs formed in the last few days. The wind slabs can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W",
-       "NW"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "Gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m, as well as on east, south and west facing slopes below approximately 2400 m. Mostly they are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of new snow and northwesterly wind, mostly small wind slabs will form. These can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
      }
     ],
-    "snowpack": "Above approximately 2200 m, the near-surface layers are in some cases still prone to triggering, especially on shady slopes. On steep south-facing slopes, a crust will form on the snow surface overnight to Sunday.\nWith a little new snow, small wind slabs will form as the day progresses, especially adjacent to ridgelines. In deeper layers of the old snowpack, people can still release fractures only in isolated cases, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.",
+    "snowpack": "With a small amount of new snow, small wind slabs formed especially adjacent to ridgelines. In addition, above around 2200 m, near-surface layers are in some cases still prone to triggering, especially on shady slopes.\nIn deeper layers of the old snowpack, people can release fractures only in very isolated cases now, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.\nIndividual gliding avalanches are still possible.",
     "travelAdvisory": "",
     "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
    },
@@ -431,16 +341,16 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2026-12-27T14:00:00Z",
+    "measuredAt": "2026-12-27T19:30:00Z",
     "historyHours": 24,
-    "snowDepth": 130.8,
+    "snowDepth": 131.8,
     "newSnow24": 0,
-    "depthChange24": 6.7,
+    "depthChange24": 5.6,
     "depthChange72": null,
-    "airTemp": -6.4,
-    "windMean": 2.1,
-    "windGust": 5.1,
-    "windDir": 214.4,
+    "airTemp": -5,
+    "windMean": 0.6,
+    "windGust": 4,
+    "windDir": 1.2,
     "windGustMax24": 12.2
    },
    "stationCandidates": [
@@ -458,10 +368,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-27T07:00:00Z",
-    "validFrom": "2026-12-27T07:00:00Z",
-    "validTo": "2026-12-27T16:00:00Z",
-    "nextUpdate": "2026-12-27T16:00:00Z",
+    "publicationTime": "2026-12-27T16:00:00Z",
+    "validFrom": "2026-12-27T16:00:00Z",
+    "validTo": "2026-12-28T16:00:00Z",
+    "nextUpdate": "2026-12-28T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -490,28 +400,10 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of northwesterly wind, wind slabs formed in the last few days. The wind slabs can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
-     },
-     {
-      "type": "gliding_snow",
-      "level": 2,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "SE",
-       "S",
-       "SW",
-       "W",
-       "NW"
-      ],
-      "lower": null,
-      "upper": 2400,
-      "period": "all_day",
-      "comment": "Gliding avalanches are possible. This applies on north facing slopes below approximately 2000 m, as well as on east, south and west facing slopes below approximately 2400 m. Mostly they are medium-sized. Areas with glide cracks are to be avoided as far as possible."
+      "comment": "As a consequence of new snow and northwesterly wind, mostly small wind slabs will form. These can be released by a single winter sport participant in some cases. Mostly avalanches are medium-sized. \n Backcountry touring and other off-piste activities call for meticulous route selection."
      }
     ],
-    "snowpack": "Above approximately 2200 m, the near-surface layers are in some cases still prone to triggering, especially on shady slopes. On steep south-facing slopes, a crust will form on the snow surface overnight to Sunday.\nWith a little new snow, small wind slabs will form as the day progresses, especially adjacent to ridgelines. In deeper layers of the old snowpack, people can still release fractures only in isolated cases, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.",
+    "snowpack": "With a small amount of new snow, small wind slabs formed especially adjacent to ridgelines. In addition, above around 2200 m, near-surface layers are in some cases still prone to triggering, especially on shady slopes.\nIn deeper layers of the old snowpack, people can release fractures only in very isolated cases now, especially where the snow cover is rather shallow or at transitions from shallow to deep snow.\nIndividual gliding avalanches are still possible.",
     "travelAdvisory": "",
     "tendency": "The danger of dry avalanches will not change significantly. Persons can release avalanches in some places. Careful route selection is recommended."
    },
@@ -520,16 +412,16 @@
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-27T14:00:00Z",
+    "measuredAt": "2026-12-27T19:30:00Z",
     "historyHours": 24,
-    "snowDepth": 83.9,
+    "snowDepth": 97.4,
     "newSnow24": 0,
-    "depthChange24": 1.8,
+    "depthChange24": 14.2,
     "depthChange72": null,
     "airTemp": -3.9,
-    "windMean": 1.3,
-    "windGust": 3.9,
-    "windDir": 226.9,
+    "windMean": 0.2,
+    "windGust": 1.7,
+    "windDir": 183.9,
     "windGustMax24": 14.7
    },
    "stationCandidates": [
