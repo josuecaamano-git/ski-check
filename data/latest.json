@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T09:16:32.943Z",
+ "generatedAt": "2026-12-31T17:50:26.492Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,16 +13,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-31T07:00:00Z",
-    "validFrom": "2026-12-31T07:00:00Z",
-    "validTo": "2026-12-31T16:00:00Z",
-    "nextUpdate": "2026-12-31T16:00:00Z",
+    "publicationTime": "2026-12-31T16:00:00Z",
+    "validFrom": "2026-12-31T16:00:00Z",
+    "validTo": "2027-01-01T16:00:00Z",
+    "nextUpdate": "2027-01-01T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 3,
       "value": "considerable",
-      "subdivision": "minus",
+      "subdivision": "neutral",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -37,34 +37,36 @@
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong wind, wind slabs will form. These can be released easily. Avalanches can reach medium size. \n Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, sometimes large wind slabs will form. Even single snow sport participants can release avalanches very easily. Natural avalanches are possible, especially in the afternoon. Avalanches can reach large size in isolated cases. \n Experience in the assessment of avalanche danger is required."
      }
     ],
-    "snowpack": "New and wind-drifted snow is being deposited on a generally well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
+    "snowpack": "New and wind-drifted snow lie on a mostly well consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase. Even single winter sport participants can release avalanches in many places, including dangerously large ones. Natural avalanches are possible. The conditions are critical for backcountry touring and other off-piste activities."
+    "tendency": "The danger exists primarily in alpine snow sports terrain. Avalanches capable of reaching valley bottoms and endangering exposed transportation routes are unlikely to occur. Numerous medium-sized and large avalanches are to be expected. The conditions are dangerous for snow sport activities outside marked and open pistes."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2026-12-31T09:00:00Z",
+    "measuredAt": "2026-12-31T17:30:00Z",
     "historyHours": 24,
-    "snowDepth": 95.9,
+    "snowDepth": 93.4,
     "newSnow24": 0,
-    "depthChange24": 9.7,
+    "depthChange24": 8.2,
     "depthChange72": null,
-    "airTemp": -1.9,
-    "windMean": 2.9,
-    "windGust": 14.8,
-    "windDir": 1.9,
+    "airTemp": -5.3,
+    "windMean": 1,
+    "windGust": 4.5,
+    "windDir": 169.7,
     "windGustMax24": 14.8
    },
    "stationCandidates": [
@@ -82,16 +84,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-31T07:00:00Z",
-    "validFrom": "2026-12-31T07:00:00Z",
-    "validTo": "2026-12-31T16:00:00Z",
-    "nextUpdate": "2026-12-31T16:00:00Z",
+    "publicationTime": "2026-12-31T16:00:00Z",
+    "validFrom": "2026-12-31T16:00:00Z",
+    "validTo": "2027-01-01T16:00:00Z",
+    "nextUpdate": "2027-01-01T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 3,
       "value": "considerable",
-      "subdivision": "neutral",
+      "subdivision": "plus",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -99,41 +101,43 @@
     ],
     "problems": [
      {
-      "type": "wind_slab",
+      "type": "new_snow",
       "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong wind, wind slabs will form over a wide area. These can be released easily. Natural avalanches are possible. In many cases avalanches are medium-sized. \n Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a strong to storm force wind, extensive wind slabs will form over a wide area. Even single snow sport participants can release avalanches very easily. An increasing number of medium-sized and, in many cases, large natural avalanches are to be expected. In the afternoon as the snowfall becomes more intense there will be an additional increase in the avalanche danger to level 4 (high). \n The conditions are critical for snow sport activities outside marked and open pistes."
      }
     ],
-    "snowpack": "New and wind-drifted snow is being deposited on a generally well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
+    "snowpack": "New and wind-drifted snow lie on a mostly well consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase slightly. Even single winter sport participants can release avalanches in many places, including dangerously large ones. Natural avalanches are possible. The conditions are critical for backcountry touring and other off-piste activities."
+    "tendency": "The danger exists primarily in alpine snow sports terrain. Avalanches capable of reaching valley bottoms and endangering exposed transportation routes are unlikely to occur. Numerous medium-sized and large avalanches are to be expected. The conditions are dangerous for snow sport activities outside marked and open pistes."
    },
    "station": {
     "code": "CHA3",
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2026-12-31T09:00:00Z",
+    "measuredAt": "2026-12-31T17:30:00Z",
     "historyHours": 24,
-    "snowDepth": 95.9,
+    "snowDepth": 93.4,
     "newSnow24": 0,
-    "depthChange24": 9.7,
+    "depthChange24": 8.2,
     "depthChange72": null,
-    "airTemp": -1.9,
-    "windMean": 2.9,
-    "windGust": 14.8,
-    "windDir": 1.9,
+    "airTemp": -5.3,
+    "windMean": 1,
+    "windGust": 4.5,
+    "windDir": 169.7,
     "windGustMax24": 14.8
    },
    "stationCandidates": [
@@ -151,16 +155,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-31T07:00:00Z",
-    "validFrom": "2026-12-31T07:00:00Z",
-    "validTo": "2026-12-31T16:00:00Z",
-    "nextUpdate": "2026-12-31T16:00:00Z",
+    "publicationTime": "2026-12-31T16:00:00Z",
+    "validFrom": "2026-12-31T16:00:00Z",
+    "validTo": "2027-01-01T16:00:00Z",
+    "nextUpdate": "2027-01-01T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 3,
       "value": "considerable",
-      "subdivision": "neutral",
+      "subdivision": "plus",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -168,41 +172,43 @@
     ],
     "problems": [
      {
-      "type": "wind_slab",
+      "type": "new_snow",
       "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong wind, wind slabs will form over a wide area. These can be released easily. Natural avalanches are possible. In many cases avalanches are medium-sized. \n Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a strong to storm force wind, extensive wind slabs will form over a wide area. Even single snow sport participants can release avalanches very easily. An increasing number of medium-sized and, in many cases, large natural avalanches are to be expected. In the afternoon as the snowfall becomes more intense there will be an additional increase in the avalanche danger to level 4 (high). \n The conditions are critical for snow sport activities outside marked and open pistes."
      }
     ],
-    "snowpack": "New and wind-drifted snow is being deposited on a generally well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
+    "snowpack": "New and wind-drifted snow lie on a mostly well consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase slightly. Even single winter sport participants can release avalanches in many places, including dangerously large ones. Natural avalanches are possible. The conditions are critical for backcountry touring and other off-piste activities."
+    "tendency": "The danger exists primarily in alpine snow sports terrain. Avalanches capable of reaching valley bottoms and endangering exposed transportation routes are unlikely to occur. Numerous medium-sized and large avalanches are to be expected. The conditions are dangerous for snow sport activities outside marked and open pistes."
    },
    "station": {
     "code": "CHA2",
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2026-12-31T09:00:00Z",
+    "measuredAt": "2026-12-31T17:30:00Z",
     "historyHours": 24,
-    "snowDepth": 118.6,
+    "snowDepth": 122.4,
     "newSnow24": 0,
-    "depthChange24": -7.4,
+    "depthChange24": 2.2,
     "depthChange72": null,
-    "airTemp": -4.7,
-    "windMean": 5.1,
-    "windGust": 14.5,
-    "windDir": 177.1,
+    "airTemp": -8.9,
+    "windMean": 4.2,
+    "windGust": 9.3,
+    "windDir": 189.7,
     "windGustMax24": 16.5
    },
    "stationCandidates": [
@@ -220,16 +226,16 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-31T07:00:00Z",
-    "validFrom": "2026-12-31T07:00:00Z",
-    "validTo": "2026-12-31T16:00:00Z",
-    "nextUpdate": "2026-12-31T16:00:00Z",
+    "publicationTime": "2026-12-31T16:00:00Z",
+    "validFrom": "2026-12-31T16:00:00Z",
+    "validTo": "2027-01-01T16:00:00Z",
+    "nextUpdate": "2027-01-01T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
       "level": 3,
       "value": "considerable",
-      "subdivision": "neutral",
+      "subdivision": "plus",
       "lower": null,
       "upper": null,
       "period": "all_day"
@@ -237,41 +243,43 @@
     ],
     "problems": [
      {
-      "type": "wind_slab",
+      "type": "new_snow",
       "level": 3,
       "aspects": [
        "N",
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong wind, wind slabs will form over a wide area. These can be released easily. Natural avalanches are possible. In many cases avalanches are medium-sized. \n Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a strong to storm force wind, extensive wind slabs will form over a wide area. Even single snow sport participants can release avalanches very easily. An increasing number of medium-sized and, in many cases, large natural avalanches are to be expected. In the afternoon as the snowfall becomes more intense there will be an additional increase in the avalanche danger to level 4 (high). \n The conditions are critical for snow sport activities outside marked and open pistes."
      }
     ],
-    "snowpack": "New and wind-drifted snow is being deposited on a generally well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
+    "snowpack": "New and wind-drifted snow lie on a mostly well consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase slightly. Even single winter sport participants can release avalanches in many places, including dangerously large ones. Natural avalanches are possible. The conditions are critical for backcountry touring and other off-piste activities."
+    "tendency": "The danger exists primarily in alpine snow sports terrain. Avalanches capable of reaching valley bottoms and endangering exposed transportation routes are unlikely to occur. Numerous medium-sized and large avalanches are to be expected. The conditions are dangerous for snow sport activities outside marked and open pistes."
    },
    "station": {
     "code": "DIA2",
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2026-12-31T09:00:00Z",
+    "measuredAt": "2026-12-31T17:30:00Z",
     "historyHours": 24,
-    "snowDepth": 174.6,
+    "snowDepth": 173.9,
     "newSnow24": 0,
     "depthChange24": -4.2,
     "depthChange72": null,
-    "airTemp": -6.3,
-    "windMean": 5.9,
-    "windGust": 20,
-    "windDir": 260.5,
+    "airTemp": -10.2,
+    "windMean": 5.6,
+    "windGust": 16.6,
+    "windDir": 215.5,
     "windGustMax24": 20.9
    },
    "stationCandidates": [
@@ -289,79 +297,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2026-12-31T07:00:00Z",
-    "validFrom": "2026-12-31T07:00:00Z",
-    "validTo": "2026-12-31T16:00:00Z",
-    "nextUpdate": "2026-12-31T16:00:00Z",
-    "highlights": "",
-    "dangerRatings": [
-     {
-      "level": 3,
-      "value": "considerable",
-      "subdivision": "minus",
-      "lower": null,
-      "upper": null,
-      "period": "all_day"
-     }
-    ],
-    "problems": [
-     {
-      "type": "wind_slab",
-      "level": 3,
-      "aspects": [
-       "N",
-       "NE",
-       "E",
-       "SE",
-       "W",
-       "NW"
-      ],
-      "lower": 2000,
-      "upper": null,
-      "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong wind, wind slabs will form. These can be released easily. Avalanches can reach medium size. \n Experience in the assessment of avalanche danger is important."
-     }
-    ],
-    "snowpack": "New and wind-drifted snow is being deposited on a generally well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
-    "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase. Even single winter sport participants can release avalanches in many places, including dangerously large ones. Natural avalanches are possible. The conditions are critical for backcountry touring and other off-piste activities."
-   },
-   "station": {
-    "code": "CHA2",
-    "name": "Pierres Fendues",
-    "elevation": 2218,
-    "distanceKm": 5.3,
-    "measuredAt": "2026-12-31T09:00:00Z",
-    "historyHours": 24,
-    "snowDepth": 118.6,
-    "newSnow24": 0,
-    "depthChange24": -7.4,
-    "depthChange72": null,
-    "airTemp": -4.7,
-    "windMean": 5.1,
-    "windGust": 14.5,
-    "windDir": 177.1,
-    "windGustMax24": 16.5
-   },
-   "stationCandidates": [
-    "CHA2",
-    "CHA3",
-    "OBM2"
-   ]
-  },
-  {
-   "id": "champery",
-   "name": "Champéry / Les Crosets",
-   "top": 2277,
-   "region": {
-    "name": "Monthey - Val d'Illiez",
-    "matchedBy": "map"
-   },
-   "bulletin": {
-    "publicationTime": "2026-12-31T07:00:00Z",
-    "validFrom": "2026-12-31T07:00:00Z",
-    "validTo": "2026-12-31T16:00:00Z",
-    "nextUpdate": "2026-12-31T16:00:00Z",
+    "publicationTime": "2026-12-31T16:00:00Z",
+    "validFrom": "2026-12-31T16:00:00Z",
+    "validTo": "2027-01-01T16:00:00Z",
+    "nextUpdate": "2027-01-01T07:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -382,35 +321,108 @@
        "NE",
        "E",
        "SE",
+       "S",
+       "SW",
        "W",
        "NW"
       ],
-      "lower": 2000,
+      "lower": 1800,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a sometimes strong wind, wind slabs will form over a wide area. These can be released easily. Natural avalanches are possible. In many cases avalanches are medium-sized. \n Experience in the assessment of avalanche danger is important."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, sometimes large wind slabs will form. Even single snow sport participants can release avalanches very easily. Natural avalanches are possible, especially in the afternoon. Avalanches can reach large size in isolated cases. \n Experience in the assessment of avalanche danger is required."
      }
     ],
-    "snowpack": "New and wind-drifted snow is being deposited on a generally well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
+    "snowpack": "New and wind-drifted snow lie on a mostly well consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
     "travelAdvisory": "",
-    "tendency": "The danger of dry avalanches will increase slightly. Even single winter sport participants can release avalanches in many places, including dangerously large ones. Natural avalanches are possible. The conditions are critical for backcountry touring and other off-piste activities."
+    "tendency": "The danger exists primarily in alpine snow sports terrain. Avalanches capable of reaching valley bottoms and endangering exposed transportation routes are unlikely to occur. Numerous medium-sized and large avalanches are to be expected. The conditions are dangerous for snow sport activities outside marked and open pistes."
+   },
+   "station": {
+    "code": "CHA2",
+    "name": "Pierres Fendues",
+    "elevation": 2218,
+    "distanceKm": 5.3,
+    "measuredAt": "2026-12-31T17:30:00Z",
+    "historyHours": 24,
+    "snowDepth": 122.4,
+    "newSnow24": 0,
+    "depthChange24": 2.2,
+    "depthChange72": null,
+    "airTemp": -8.9,
+    "windMean": 4.2,
+    "windGust": 9.3,
+    "windDir": 189.7,
+    "windGustMax24": 16.5
+   },
+   "stationCandidates": [
+    "CHA2",
+    "CHA3",
+    "OBM2"
+   ]
+  },
+  {
+   "id": "champery",
+   "name": "Champéry / Les Crosets",
+   "top": 2277,
+   "region": {
+    "name": "Monthey - Val d'Illiez",
+    "matchedBy": "map"
+   },
+   "bulletin": {
+    "publicationTime": "2026-12-31T16:00:00Z",
+    "validFrom": "2026-12-31T16:00:00Z",
+    "validTo": "2027-01-01T16:00:00Z",
+    "nextUpdate": "2027-01-01T07:00:00Z",
+    "highlights": "",
+    "dangerRatings": [
+     {
+      "level": 3,
+      "value": "considerable",
+      "subdivision": "plus",
+      "lower": null,
+      "upper": null,
+      "period": "all_day"
+     }
+    ],
+    "problems": [
+     {
+      "type": "new_snow",
+      "level": 3,
+      "aspects": [
+       "N",
+       "NE",
+       "E",
+       "SE",
+       "S",
+       "SW",
+       "W",
+       "NW"
+      ],
+      "lower": 1800,
+      "upper": null,
+      "period": "all_day",
+      "comment": "As a consequence of new snow and a strong to storm force wind, extensive wind slabs will form over a wide area. Even single snow sport participants can release avalanches very easily. An increasing number of medium-sized and, in many cases, large natural avalanches are to be expected. In the afternoon as the snowfall becomes more intense there will be an additional increase in the avalanche danger to level 4 (high). \n The conditions are critical for snow sport activities outside marked and open pistes."
+     }
+    ],
+    "snowpack": "New and wind-drifted snow lie on a mostly well consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
+    "travelAdvisory": "",
+    "tendency": "The avalanche situation is dangerous. Very large avalanches are to be expected. These can reach a long way and endanger transportation routes that are exposed. Backcountry touring and other off-piste activities call for extensive experience in the assessment of avalanche danger and great restraint."
    },
    "station": {
     "code": "ILI2",
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2026-12-31T09:00:00Z",
+    "measuredAt": "2026-12-31T17:30:00Z",
     "historyHours": 24,
-    "snowDepth": 91,
+    "snowDepth": 91.2,
     "newSnow24": 0,
-    "depthChange24": 12.4,
+    "depthChange24": 13.4,
     "depthChange72": null,
-    "airTemp": -3.9,
-    "windMean": 1.1,
-    "windGust": 17.6,
-    "windDir": 229.8,
-    "windGustMax24": 20.6
+    "airTemp": -6.9,
+    "windMean": 4.8,
+    "windGust": 11,
+    "windDir": 196,
+    "windGustMax24": 20.9
    },
    "stationCandidates": [
     "ILI2",
