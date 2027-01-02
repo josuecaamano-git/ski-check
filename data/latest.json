@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T03:19:40.590Z",
+ "generatedAt": "2027-01-02T11:18:45.587Z",
  "bulletinAvailable": true,
  "source": "WSL Institute for Snow and Avalanche Research SLF (CC BY 4.0) — www.slf.ch",
  "errors": [],
@@ -13,10 +13,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2027-01-01T16:00:00Z",
-    "validFrom": "2027-01-01T16:00:00Z",
+    "publicationTime": "2027-01-02T07:00:00Z",
+    "validFrom": "2027-01-02T07:00:00Z",
     "validTo": "2027-01-02T16:00:00Z",
-    "nextUpdate": "2027-01-02T07:00:00Z",
+    "nextUpdate": "2027-01-02T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -43,7 +43,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs will form over a wide area. Large natural avalanches are to be expected. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs formed over a wide area. Natural avalanches are to be expected, even large ones. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
      }
     ],
     "snowpack": "Instabilities are present in the new and wind-drifted snow. The new and wind-drifted snow lies on a mostly well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
@@ -55,16 +55,16 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 5.6,
-    "measuredAt": "2027-01-02T03:00:00Z",
+    "measuredAt": "2027-01-02T11:00:00Z",
     "historyHours": 24,
-    "snowDepth": 93.8,
+    "snowDepth": 107,
     "newSnow24": 4.8,
-    "depthChange24": -1.6,
+    "depthChange24": 13.1,
     "depthChange72": null,
-    "airTemp": -4.6,
-    "windMean": 1.6,
-    "windGust": 3.4,
-    "windDir": 167.9,
+    "airTemp": -3.6,
+    "windMean": 1,
+    "windGust": 2.1,
+    "windDir": 157.5,
     "windGustMax24": 13.4
    },
    "stationCandidates": [
@@ -82,10 +82,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2027-01-01T16:00:00Z",
-    "validFrom": "2027-01-01T16:00:00Z",
+    "publicationTime": "2027-01-02T07:00:00Z",
+    "validFrom": "2027-01-02T07:00:00Z",
     "validTo": "2027-01-02T16:00:00Z",
-    "nextUpdate": "2027-01-02T07:00:00Z",
+    "nextUpdate": "2027-01-02T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -112,7 +112,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs will form over a wide area. Large natural avalanches are to be expected. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs formed over a wide area. Natural avalanches are to be expected, even large ones. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
      }
     ],
     "snowpack": "Instabilities are present in the new and wind-drifted snow. The new and wind-drifted snow lies on a mostly well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
@@ -124,16 +124,16 @@
     "name": "Col de Bretaye",
     "elevation": 1780,
     "distanceKm": 0.4,
-    "measuredAt": "2027-01-02T03:00:00Z",
+    "measuredAt": "2027-01-02T11:00:00Z",
     "historyHours": 24,
-    "snowDepth": 93.8,
+    "snowDepth": 107,
     "newSnow24": 4.8,
-    "depthChange24": -1.6,
+    "depthChange24": 13.1,
     "depthChange72": null,
-    "airTemp": -4.6,
-    "windMean": 1.6,
-    "windGust": 3.4,
-    "windDir": 167.9,
+    "airTemp": -3.6,
+    "windMean": 1,
+    "windGust": 2.1,
+    "windDir": 157.5,
     "windGustMax24": 13.4
    },
    "stationCandidates": [
@@ -151,10 +151,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2027-01-01T16:00:00Z",
-    "validFrom": "2027-01-01T16:00:00Z",
+    "publicationTime": "2027-01-02T07:00:00Z",
+    "validFrom": "2027-01-02T07:00:00Z",
     "validTo": "2027-01-02T16:00:00Z",
-    "nextUpdate": "2027-01-02T07:00:00Z",
+    "nextUpdate": "2027-01-02T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -181,7 +181,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs will form over a wide area. Large natural avalanches are to be expected. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs formed over a wide area. Natural avalanches are to be expected, even large ones. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
      }
     ],
     "snowpack": "Instabilities are present in the new and wind-drifted snow. The new and wind-drifted snow lies on a mostly well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
@@ -193,16 +193,16 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 1.4,
-    "measuredAt": "2027-01-02T02:30:00Z",
-    "historyHours": 23,
-    "snowDepth": 119.7,
+    "measuredAt": "2027-01-02T11:00:00Z",
+    "historyHours": 24,
+    "snowDepth": 128.4,
     "newSnow24": 6.9,
-    "depthChange24": -8.8,
+    "depthChange24": 9.9,
     "depthChange72": null,
-    "airTemp": -7.4,
-    "windMean": 0.2,
-    "windGust": 4.7,
-    "windDir": 191.9,
+    "airTemp": -6.1,
+    "windMean": 1.2,
+    "windGust": 1.8,
+    "windDir": 27.3,
     "windGustMax24": 25
    },
    "stationCandidates": [
@@ -220,10 +220,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2027-01-01T16:00:00Z",
-    "validFrom": "2027-01-01T16:00:00Z",
+    "publicationTime": "2027-01-02T07:00:00Z",
+    "validFrom": "2027-01-02T07:00:00Z",
     "validTo": "2027-01-02T16:00:00Z",
-    "nextUpdate": "2027-01-02T07:00:00Z",
+    "nextUpdate": "2027-01-02T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -250,7 +250,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs will form over a wide area. Large natural avalanches are to be expected. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs formed over a wide area. Natural avalanches are to be expected, even large ones. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
      }
     ],
     "snowpack": "Instabilities are present in the new and wind-drifted snow. The new and wind-drifted snow lies on a mostly well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
@@ -262,16 +262,16 @@
     "name": "Tsanfleuron",
     "elevation": 2569,
     "distanceKm": 3,
-    "measuredAt": "2027-01-02T03:00:00Z",
+    "measuredAt": "2027-01-02T11:00:00Z",
     "historyHours": 24,
-    "snowDepth": 162.1,
+    "snowDepth": 163.2,
     "newSnow24": 10.2,
-    "depthChange24": -17.6,
+    "depthChange24": -11.8,
     "depthChange72": null,
-    "airTemp": -8.7,
-    "windMean": 3.5,
-    "windGust": 13.9,
-    "windDir": 244.3,
+    "airTemp": -7.6,
+    "windMean": 2.5,
+    "windGust": 5.4,
+    "windDir": 335.2,
     "windGustMax24": 29.5
    },
    "stationCandidates": [
@@ -289,10 +289,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2027-01-01T16:00:00Z",
-    "validFrom": "2027-01-01T16:00:00Z",
+    "publicationTime": "2027-01-02T07:00:00Z",
+    "validFrom": "2027-01-02T07:00:00Z",
     "validTo": "2027-01-02T16:00:00Z",
-    "nextUpdate": "2027-01-02T07:00:00Z",
+    "nextUpdate": "2027-01-02T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -319,7 +319,7 @@
       "lower": 2000,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs will form over a wide area. Large natural avalanches are to be expected. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs formed over a wide area. Natural avalanches are to be expected, even large ones. Transportation routes situated at higher altitudes can be endangered occasionally. \n Even single snow sport participants can release avalanches very easily. \n The conditions are very critical for snow sport activities outside marked and open pistes."
      }
     ],
     "snowpack": "Instabilities are present in the new and wind-drifted snow. The new and wind-drifted snow lies on a mostly well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
@@ -331,16 +331,16 @@
     "name": "Pierres Fendues",
     "elevation": 2218,
     "distanceKm": 5.3,
-    "measuredAt": "2027-01-02T02:30:00Z",
-    "historyHours": 23,
-    "snowDepth": 119.7,
+    "measuredAt": "2027-01-02T11:00:00Z",
+    "historyHours": 24,
+    "snowDepth": 128.4,
     "newSnow24": 6.9,
-    "depthChange24": -8.8,
+    "depthChange24": 9.9,
     "depthChange72": null,
-    "airTemp": -7.4,
-    "windMean": 0.2,
-    "windGust": 4.7,
-    "windDir": 191.9,
+    "airTemp": -6.1,
+    "windMean": 1.2,
+    "windGust": 1.8,
+    "windDir": 27.3,
     "windGustMax24": 25
    },
    "stationCandidates": [
@@ -358,10 +358,10 @@
     "matchedBy": "map"
    },
    "bulletin": {
-    "publicationTime": "2027-01-01T16:00:00Z",
-    "validFrom": "2027-01-01T16:00:00Z",
+    "publicationTime": "2027-01-02T07:00:00Z",
+    "validFrom": "2027-01-02T07:00:00Z",
     "validTo": "2027-01-02T16:00:00Z",
-    "nextUpdate": "2027-01-02T07:00:00Z",
+    "nextUpdate": "2027-01-02T16:00:00Z",
     "highlights": "",
     "dangerRatings": [
      {
@@ -390,7 +390,7 @@
       "lower": 2200,
       "upper": null,
       "period": "all_day",
-      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs will form over a wide area. Large and, in isolated cases, very large natural avalanches are to be expected. Exposed parts of transportation routes can be endangered in some cases. \n Even single snow sport participants can release avalanches very easily. \n The conditions are dangerous for snow sport activities outside marked and open pistes."
+      "comment": "As a consequence of new snow and a strong to storm force westerly wind, extensive wind slabs formed over a wide area. Natural avalanches are to be expected, even very large ones in isolated cases. Exposed parts of transportation routes can be endangered in some cases. \n Even single snow sport participants can release avalanches very easily. \n The conditions are dangerous for snow sport activities outside marked and open pistes."
      }
     ],
     "snowpack": "Instabilities are present in the new and wind-drifted snow. The new and wind-drifted snow lies on a mostly well-consolidated snowpack. Avalanche releases deeper in the snowpack are scarcely to be expected.",
@@ -402,16 +402,16 @@
     "name": "Les Collines",
     "elevation": 2022,
     "distanceKm": 2.4,
-    "measuredAt": "2027-01-02T03:00:00Z",
+    "measuredAt": "2027-01-02T11:00:00Z",
     "historyHours": 24,
-    "snowDepth": 78.7,
+    "snowDepth": 93.2,
     "newSnow24": 6.7,
-    "depthChange24": -15.5,
+    "depthChange24": 16.8,
     "depthChange72": null,
-    "airTemp": -5.5,
-    "windMean": 1.7,
-    "windGust": 9.5,
-    "windDir": 204.7,
+    "airTemp": -4.8,
+    "windMean": 0.3,
+    "windGust": 3.2,
+    "windDir": 278.9,
     "windGustMax24": 26.6
    },
    "stationCandidates": [
